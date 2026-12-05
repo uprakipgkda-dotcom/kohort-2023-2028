@@ -1,11 +1,11 @@
 <!doctype html>
+<!-- e-Praktikum v2.1.0 · 2026-12-05 · Pentadbir -->
 <html lang="ms">
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>Penempatan Praktikum IPDA</title>
 <style>
-/* Hallmark stamp: job = place practicum students into district schools; material = cool paper, deep blue ink, one yellow signal; floor = Hallmark 2.0 rules 1-15 */
 :root{
   --paper: oklch(98.4% 0.005 250);
   --paper-2: oklch(95.8% 0.009 252);
@@ -43,9 +43,7 @@ body{
 }
 a{color:var(--blue)}
 :focus-visible{outline:2px solid var(--focus);outline-offset:2px;border-radius:4px}
-
 .shell{display:grid;grid-template-columns:248px minmax(0,1fr);min-height:100vh}
-
 .rail{
   background:var(--surface);border-right:1px solid var(--rule);
   padding:22px 16px;display:flex;flex-direction:column;gap:6px;
@@ -76,14 +74,12 @@ a{color:var(--blue)}
 .rail .filters{display:flex;flex-direction:column;gap:10px;margin-top:18px;padding-top:14px;border-top:1px solid var(--rule)}
 .rail .filters .fld{font-size:11.5px;color:var(--muted)}
 .rail .filters select{padding:6px 8px;font-size:13px}
-
 .main{min-width:0;padding:26px 30px 70px;max-width:1320px}
 .view{display:none}
 .view.active{display:block}
 .view-head{display:flex;align-items:flex-end;justify-content:space-between;gap:16px;margin-bottom:16px;flex-wrap:wrap}
 .view-head h1{margin:0;font-size:23px;font-weight:680;letter-spacing:-.01em}
 .view-head p{margin:4px 0 0;color:var(--muted);font-size:13.5px;max-width:62ch}
-
 .card{
   background:var(--surface);border:1px solid var(--rule);border-radius:var(--r-card);
   padding:16px 18px;margin-bottom:16px;box-shadow:var(--shadow-card);
@@ -99,7 +95,6 @@ a{color:var(--blue)}
 .pintu-kad{width:100%;max-width:360px;background:var(--surface);border:1px solid var(--rule);border-radius:14px;padding:22px;box-shadow:var(--shadow-card);display:flex;flex-direction:column;gap:12px}
 .pintu-kad .brand{margin-bottom:2px}
 .pintu-kad .err{min-height:16px;margin:0}
-
 button{font:inherit}
 .btn{
   background:var(--blue);color:var(--surface);border:0;border-radius:var(--r-input);
@@ -120,12 +115,10 @@ button{font:inherit}
 }
 .btn-mini:hover{border-color:var(--blue);color:var(--blue-deep)}
 .btn-link{background:none;border:0;color:var(--blue);padding:0;cursor:pointer;text-decoration:underline;text-underline-offset:2px}
-
 .stat{font-size:12.5px;color:var(--muted)}
 .stat b{color:var(--ink);font-size:14px}
 label.inline{font-size:12.5px;color:var(--muted);display:flex;align-items:center;gap:6px}
 input[type=number]{font:inherit;padding:6px 8px;border:1px solid var(--rule-2);border-radius:6px;width:64px}
-
 .panel{
   background:var(--surface);border:1px solid var(--rule);border-radius:var(--r-card);
   overflow:auto;max-height:58vh;box-shadow:var(--shadow-card)
@@ -135,12 +128,10 @@ th,td{padding:8px 10px;border-bottom:1px solid var(--rule);text-align:left;verti
 th{background:var(--paper-2);font-weight:600;color:var(--ink-2);position:sticky;top:0;z-index:1;white-space:nowrap}
 tbody tr:hover{background:var(--paper)}
 td select{max-width:330px}
-
 .pill{display:inline-block;padding:2px 9px;border-radius:999px;font-size:11.5px;background:var(--paper-2);color:var(--ink-2)}
 .pill.ok{background:var(--ok-wash);color:var(--ok)}
 .pill.bad{background:var(--bad-wash);color:var(--bad)}
 .pill.warn{background:var(--yellow-wash);color:var(--yellow-deep)}
-
 .grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(220px,1fr));gap:14px}
 .fld{display:flex;flex-direction:column;gap:5px;font-size:12.5px;color:var(--ink-2);min-width:0}
 .fld input,.fld select{
@@ -150,13 +141,11 @@ td select{max-width:330px}
 }
 .fld input:focus,.fld select:focus{border-color:var(--blue);box-shadow:0 0 0 3px var(--blue-wash);outline:none}
 .wide{grid-column:1/-1}
-
 .banner{
   background:var(--yellow-wash);border:1px solid var(--yellow);
   border-radius:var(--r-card);padding:12px 14px;font-size:13px;color:var(--ink-2);margin-bottom:16px
 }
 .banner b{color:var(--ink)}
-
 @media (max-width:900px){
   .shell{grid-template-columns:1fr}
   .rail{position:static;height:auto;border-right:0;border-bottom:1px solid var(--rule);padding:14px}
@@ -418,7 +407,7 @@ td select{max-width:330px}
       </div>
     </section>
 
-    <!-- LAPORAN -->
+    <!-- PERMINTAAN -->
     <section id="tab-permintaan" class="view">
       <div class="view-head">
         <div>
@@ -517,6 +506,7 @@ td select{max-width:330px}
       </div>
     </section>
 
+    <!-- LAPORAN -->
     <section id="tab-laporan" class="view">
       <div class="view-head">
         <div>
@@ -563,6 +553,8 @@ td select{max-width:330px}
         </div>
       </div>
     </section>
+
+    <!-- PENYELIA -->
     <section id="tab-penyelia" class="view">
       <div class="view-head">
         <div>
@@ -599,16 +591,29 @@ td select{max-width:330px}
 
 <script src="config.js"></script>
 <script>
-
 "use strict";
+/* ============================================================
+   ADMIN.JS — dipasang ke admin.html
+   v2.1.0 · 2026-12-05 · IPDA
+   ============================================================ */
+
 const KEY = "praktikum.penempatan.v4";
 const state = { sekolah: [], pelajar: [], sejarah: [], sekat: [], tetingkap: {}, kuota: 2,
                 permintaan: {}, hadOpsyen: {}, laras: {} };
-const SLOT = { muridPerSlot: 200, min: 2, max: 5 };   // kuota ikut murid/200, lantai 2, siling 5 (sekolah besar)
+const SLOT = { muridPerSlot: 200, min: 2, max: 5 };
 const KOMPONEN = ["PBS 1","PBS 2","Praktikum Fasa 1","Praktikum Fasa 2/Internship"];
 const KOD = {"PBS 1":"PRKA3151","PBS 2":"PRKA3171","Praktikum Fasa 1":"PRKA3195",
              "Praktikum Fasa 2/Internship":"PRKA3245/PRKA3272","Praktikum (PDPP)":"PRKA2045"};
-let suntingId = null;   // id pelajar yang sedang disunting dalam borang
+const OPSYEN = ["Bahasa Melayu","Bahasa Inggeris (TESL)","Matematik","Sains","Pendidikan Islam",
+                "Pendidikan Khas","Prasekolah","Pendidikan Seni Visual","Bahasa Cina","Bahasa Tamil"];
+const OPSYEN_SENARAI = OPSYEN;
+let suntingId = null;
+
+/* ---------- konfigurasi ---------- */
+function apiURL(){ return (window.KONFIG&&window.KONFIG.API_URL)||""; }
+const KUNCI_ADMIN=(window.KONFIG&&window.KONFIG.KUNCI)||"";
+function uaksi(a){ return apiURL()+"?aksi="+encodeURIComponent(a)+(KUNCI_ADMIN?"&kunci="+encodeURIComponent(KUNCI_ADMIN):""); }
+function uaksiLuar(a){ return uaksi(a); }
 
 /* ---------- simpanan ---------- */
 function simpan(){ localStorage.setItem(KEY, JSON.stringify({sekolah:state.sekolah, pelajar:state.pelajar, sejarah:state.sejarah, sekat:state.sekat, tetingkap:state.tetingkap, kuota:state.kuota, permintaan:state.permintaan, hadOpsyen:state.hadOpsyen, laras:state.laras})); }
@@ -623,6 +628,7 @@ function muat(){
     if(d.kuota) state.kuota = d.kuota;
     if(d.permintaan && typeof d.permintaan === "object") state.permintaan = d.permintaan;
     if(d.hadOpsyen && typeof d.hadOpsyen === "object") state.hadOpsyen = d.hadOpsyen;
+    if(d.laras && typeof d.laras === "object") state.laras = d.laras;
   }catch(e){ /* data rosak — mula kosong */ }
 }
 function disekat(kod){ return state.sekat.includes(kod); }
@@ -630,8 +636,6 @@ function jenisSekolah(kod){
   const s=state.sekolah.find(x=>x.kod===kod);
   return s?String(s.jenis||"").toUpperCase():"";
 }
-/* Semua sekolah (SK, SJKC, SJKT) menerima SEMUA opsyen.
-   Tetapan boleh diubah: jika mahu hadkan semula, isi senarai di bawah. */
 const HAD_OPSYEN_SEKOLAH = { SJKC: null, SJKT: null };
 function opsyenDibenarkan(kod){
   const j=jenisSekolah(kod);
@@ -645,26 +649,22 @@ function opsyenLayak(p, kod){
   const o=String(p.opsyen||"").toLowerCase();
   return dibenar.some(x=>o.indexOf(x.toLowerCase())>=0);
 }
-/* kapasiti maksimum sesebuah komponen: semua sekolah × semua opsyen yang terlibat */
 function kapasitiKomponen(k){
   const opsyen=[...new Set(state.pelajar.filter(p=>p.komponen===k).map(p=>p.opsyen))];
   if(!opsyen.length) return 0;
   return state.sekolah.reduce((a,s)=>a+kuotaSekolah(s.kod)*opsyen.length,0);
 }
-/* kuota setiap opsyen bergantung pada bilangan murid sekolah */
 function kuotaSekolah(kod){
   const s=state.sekolah.find(x=>x.kod===kod);
   const murid=(s && s.murid) || 0;
   const kira=Math.round(murid/(SLOT.muridPerSlot||200));
   return Math.max(SLOT.min, Math.min(SLOT.max, kira || SLOT.min));
 }
-/* had pelajar bagi satu opsyen di satu sekolah — lalai 2, boleh diubah admin */
-const HAD_LALAI=3;   // siling pelajar bagi satu opsyen di satu sekolah
+const HAD_LALAI=3;
 function hadOpsyen(opsyen){
   const n=Number((state.hadOpsyen||{})[opsyen]);
   return Number.isFinite(n) && n>0 ? n : HAD_LALAI;
 }
-/* permintaan sekolah bagi (komponen, opsyen); null = sekolah tidak menghantar permintaan */
 function permintaanKuota(kod, opsyen, komponen){
   const r=(state.permintaan||{})[kod];
   if(!r || !r.komponen) return null;
@@ -678,7 +678,6 @@ function adaPermintaan(kod, komponen){
   const r=(state.permintaan||{})[kod];
   return !!(r && r.komponen && r.komponen[komponen]);
 }
-/* kuota sebenar = min(had opsyen, formula murid, permintaan sekolah) */
 function larasKuota(kod, opsyen, komponen){
   const v=(state.laras||{})[kod+"|"+opsyen+"|"+komponen];
   const n=v?Number(v.kuota):NaN;
@@ -686,7 +685,7 @@ function larasKuota(kod, opsyen, komponen){
 }
 function kuotaSel(kod, opsyen, komponen){
   const khas=larasKuota(kod, opsyen, komponen);
-  if(khas) return khas.kuota;                           /* pengecualian admin mengatasi semua */
+  if(khas) return khas.kuota;
   const asas=Math.min(hadOpsyen(opsyen), kuotaSekolah(kod));
   const pm=permintaanKuota(kod, opsyen, komponen);
   return pm==null ? asas : Math.min(asas, pm);
@@ -694,6 +693,7 @@ function kuotaSel(kod, opsyen, komponen){
 function kuotaKhas(kod, opsyen, komponen){ return larasKuota(kod, opsyen, komponen); }
 
 /* ---------- utiliti ---------- */
+const LOKASI_ASAS={lat:6.2434879, lon:100.4326264, nama:"IPG Kampus Darulaman"};
 function jarakKm(a,b){
   if(!a || !b || a.lat==null || b.lat==null || a.lon==null || b.lon==null) return null;
   const R=6371, r=x=>x*Math.PI/180;
@@ -715,7 +715,7 @@ function parseCSV(text){
       if(c==='"') q=true;
       else if(c===","){ row.push(cur); cur=""; }
       else if(c==="\n"){ row.push(cur); rows.push(row); row=[]; cur=""; }
-      else if(c==="\r"){ /* abaikan */ }
+      else if(c==="\r"){ }
       else cur+=c;
     }
   }
@@ -758,7 +758,6 @@ function importPelajar(rows){
            p1:idx("pilihan1"),p2:idx("pilihan2"),p3:idx("pilihan3"),
            kap:idx("kapasiti"),rakan:idx("rakan"),kemas:idx("kemas_kini"),jantina:idx("jantina")};
   if(i.nama<0||i.opsyen<0) throw new Error("CSV pelajar mesti ada kolum nama dan opsyen.");
-  /* kekalkan penempatan, kunci dan tetapan sedia ada mengikut IC / matrik */
   const lama={};
   for(const p of state.pelajar||[]){
     if(p.ic) lama["ic:"+String(p.ic).replace(/[^0-9]/g,"")]=p;
@@ -816,17 +815,15 @@ function kumpulanKenderaan(){
   const ikut=new Map();
   for(const p of state.pelajar){
     if(p.matrik) ikut.set((p.komponen||"")+"|"+p.matrik, p);
-    if(p.ic) ikut.set((p.komponen||"")+"|"+p.ic, p);     // pelajar boleh disenaraikan ikut IC
+    if(p.ic) ikut.set((p.komponen||"")+"|"+p.ic, p);
   }
   const jiran=new Map(state.pelajar.map(p=>[p.id,new Set()]));
   for(const p of state.pelajar){
     for(const m of p.rakan){
       if(!m || m===p.matrik || m===p.ic) continue;
       const q=ikut.get((p.komponen||"")+"|"+m);
-      /* kongsi kenderaan: jantina sama; jika kedua-duanya sudah ditempatkan, sekolah mesti sama */
       const jantinaSama = q && jantinaP(q)===jantinaP(p);
       const sekolahSama = q && (!p.sekolah || !q.sekolah || p.sekolah===q.sekolah);
-      // dua hala wajib (boleh guna no. matrik atau no. kad pengenalan)
       if(q && jantinaSama && sekolahSama && (q.rakan.includes(p.matrik) || q.rakan.includes(p.ic))){
         jiran.get(p.id).add(q.id); jiran.get(q.id).add(p.id);
       }
@@ -888,13 +885,11 @@ function bolehKumpulan(g, kod, beban){
     if(sekolahTerlarang(p).has(kod)) return false;
     const k=kunci(p,kod);
     const n=(beban[k]||0)+(tally[k]||0);
-    if(n>=kuotaSel(kod, p.opsyen, p.komponen)) return false;   // had opsyen + permintaan sekolah
+    if(n>=kuotaSel(kod, p.opsyen, p.komponen)) return false;
     tally[k]=(tally[k]||0)+1;
   }
   return true;
 }
-/* Keutamaan: (1) permintaan sekolah — penapis dalam bolehKumpulan,
-   (2) permintaan pelajar (pilihan 1→3), (3) kekuatan kumpulan, (4) jarak */
 function calonPilihan(g){
   const set=new Set();
   g.ahli.forEach(p=>pilihan(p).forEach(k=>set.add(k)));
@@ -906,7 +901,7 @@ function calonPilihan(g){
     for(const p of g.ahli){
       const i=pilihan(p).indexOf(kod);
       const r=(i<0?9:i+1);
-      if(r<rank) rank=r;          // keutamaan terbaik dalam kumpulan
+      if(r<rank) rank=r;
       if(i>=0) cakup++;
     }
     const km=jarakKm(ref,s);
@@ -920,8 +915,7 @@ function calonSemua(g){
     .sort((a,b)=>a.km-b.km);
 }
 
-/* ---------- penetapan ---------- */
-/* ---------- undo penetapan ---------- */
+/* ---------- undo ---------- */
 const KUNCI_UNDO="praktikum-undo-v1";
 function simpanUndo(sebab){
   try{
@@ -944,21 +938,24 @@ function undoPenempatan(){
     n++;
   });
   simpan(); render(); simpanUndo("selepas undo");
-  document.getElementById("penetapan-err").textContent="Undo selesai — "+n+" pelajar dikembalikan ke keadaan sebelum "+(d.sebab||"tindakan terakhir")+".";
+  document.getElementById("penetapan-err").textContent="Undo selesai — "+n+" pelajar dikembalikan.";
 }
+
+/* ---------- penetapan ---------- */
 function tetapkanAuto(){
   const err=document.getElementById("penetapan-err");
   err.textContent="";
   if(!state.sekolah.length) return err.textContent="Muat data sekolah dahulu.";
   if(!state.pelajar.length) return err.textContent="Muat data pelajar dahulu.";
+  const asas=state.lokasiAsas||LOKASI_ASAS;
   const tanpa=state.pelajar.filter(p=>p.lat==null||p.lon==null);
-  if(tanpa.length) return err.textContent=tanpa.length+" pelajar tiada koordinat. Geokod alamat mereka dahulu.";
+  tanpa.forEach(p=>{ p.lat=Number(asas.lat); p.lon=Number(asas.lon); p.lokasi_asas=true; });
 
   simpanUndo("jalankan penetapan");
   const skop=(document.getElementById("skop-tetap")||{}).value||"semua";
   const daerahSkop=nilai("filter-daerah");
   const dalamSkop=p=>{
-    if(!pilihan(p).length) return false;              // wajib sudah memohon
+    if(!pilihan(p).length) return false;
     if(skop==="belum" && p.sekolah) return false;
     if(skop==="memilih" && !pilihan(p).length) return false;
     if(skop==="daerah" && daerahSkop && daerahPelajar(p)!==daerahSkop) return false;
@@ -967,9 +964,6 @@ function tetapkanAuto(){
   for(const p of state.pelajar){ if(!p.manual && !p.kunci && dalamSkop(p)){ p.sekolah=null; p.jarak=null; p.status=""; } }
   const beban=kiraBeban();
   const kumpulan=kumpulanKenderaan();
-
-  // urutan: komponen ikut buku, pelajar yang ADA pilihan dahulu,
-  // kemudian yang paling terhad pilihan (supaya permintaan pelajar dihormati)
   const urutKomponen=k=>{ const i=KOMPONEN.indexOf(k); return i<0?99:i; };
   kumpulan.sort((a,b)=>{
     const ka=urutKomponen(a.ahli[0].komponen), kb=urutKomponen(b.ahli[0].komponen);
@@ -980,21 +974,16 @@ function tetapkanAuto(){
   const gagal=[], pecah=[];
   for(const g of kumpulan){
     if(g.ahli.every(p=>p.manual||p.kunci)) continue;
-
     if(!g.cukup){
-      // kapasiti kenderaan tidak mencukupi — tempatkan individu, tanda
       pecah.push(g.label);
       for(const p of g.ahli){ if(!p.manual&&!p.kunci) tempatIndividu(p, beban, "kapasiti"); }
       continue;
     }
-
     let pilih=null, statusKumpulan="";
     for(const c of calonPilihan(g)){
       if(bolehKumpulan(g,c.kod,beban)){ pilih=c; statusKumpulan="ok"; break; }
     }
     if(!pilih){
-      // tiada sekolah yang boleh menampung seluruh kumpulan (kuota/opsyen) —
-      // pecahkan kumpulan, tempatkan setiap ahli mengikut pilihannya sendiri
       if(g.ahli.length>1) pecah.push(g.label+" (kuota tidak cukup untuk "+g.ahli.length+" ahli)");
       for(const p of g.ahli){ if(!p.manual&&!p.kunci && dalamSkop(p)) tempatIndividu(p, beban, "luar"); }
       continue;
@@ -1005,7 +994,6 @@ function tetapkanAuto(){
       p.sekolah=pilih.kod;
       p.jarak=+jarakKm(p,pilih.s).toFixed(2);
       p.dikemas=new Date().toISOString();
-      // status per pelajar: OK hanya jika sekolah itu dalam senarai pilihannya sendiri
       p.status = statusKumpulan==="luar" ? "luar"
                : (pilihan(p).includes(pilih.kod) ? "ok" : "rakan");
       p.kumpulan=g.label;
@@ -1013,21 +1001,17 @@ function tetapkanAuto(){
       beban[k]=(beban[k]||0)+1;
     }
   }
-  /* Tiada penempatan di luar pilihan pelajar.
-     Pelajar yang tiada ruang dalam pilihan 1–3 dibiarkan tanpa sekolah (status "gagal")
-     dan diselesaikan secara MANUAL oleh Unit Praktikum. */
-  let rawak=0;
   const takDapat=state.pelajar.filter(p=>!p.manual && !p.kunci && !p.sekolah && dalamSkop(p));
   takDapat.forEach(p=>{ p.status="gagal"; });
   simpan(); render();
 
   const nota=[];
   if(takDapat.length) nota.push(takDapat.length+" pelajar tiada ruang dalam pilihan 1–3 (perlu tindakan manual)");
+  if(tanpa.length) nota.push(tanpa.length+" pelajar tiada alamat — jarak dikira dari "+asas.nama);
   if(gagal.length) nota.push(gagal.length+" kumpulan tidak dapat ditempatkan: "+gagal.slice(0,5).join(", "));
-  if(pecah.length) nota.push(pecah.length+" kumpulan dipecahkan (kapasiti kenderaan tidak cukup): "+pecah.join(", "));
+  if(pecah.length) nota.push(pecah.length+" kumpulan dipecahkan: "+pecah.join(", "));
   if(nota.length) err.textContent=nota.join(" · ");
 }
-/* Sebab mengapa pilihan pelajar tidak dapat dipenuhi — dipaparkan kepada admin. */
 function sebabPilihan(p){
   const pil=pilihan(p);
   if(!pil.length) return "Tiada pilihan dihantar oleh pelajar";
@@ -1053,9 +1037,7 @@ function sebabPilihan(p){
   }
   return nota.join(" · ");
 }
-/* Pelajar yang menghantar/mengubah pilihan SELEPAS penempatannya dikemas. */
 function senaraiPilihanBerubah(){
-  /* pelajar yang sudah dikunci tidak dimasukkan — penempatannya sudah dimuktamadkan */
   return state.pelajar.filter(p=>{
     if(p.kunci) return false;
     if(!pilihan(p).length) return false;
@@ -1065,7 +1047,6 @@ function senaraiPilihanBerubah(){
   });
 }
 function tempatIndividu(p, beban, sebab){
-  /* HANYA sekolah dalam pilihan pelajar, ikut susunan pilihan 1 → 3 */
   const senarai=pilihan(p).map(kod=>state.sekolah.find(s=>s.kod===kod)).filter(Boolean);
   for(const s of senarai){
     if(disekat(s.kod)) continue;
@@ -1085,15 +1066,15 @@ function tempatIndividu(p, beban, sebab){
 }
 function tukarSekolah(id, kod, paksa){
   const p=state.pelajar.find(x=>x.id===id); if(!p) return;
-  if(p.kunci) return alert("Penempatan pelajar ini dikunci. Buka kunci dahulu sebelum menukar sekolah.");
+  if(p.kunci) return alert("Penempatan pelajar ini dikunci. Buka kunci dahulu.");
   if(!kod){ p.sekolah=null; p.jarak=null; p.manual=false; p.status=""; p.dikemas=new Date().toISOString(); simpan(); render(); return; }
   const s=state.sekolah.find(x=>x.kod===kod); if(!s) return;
   if(!opsyenLayak(p,kod)){
-    alert("Ditolak: "+s.nama+" hanya menerima opsyen "+(opsyenDibenarkan(kod)||[]).join(", ")+". Opsyen anda: "+p.opsyen+".");
+    alert("Ditolak: "+s.nama+" hanya menerima opsyen "+(opsyenDibenarkan(kod)||[]).join(", ")+".");
     render(); return;
   }
   if(sekolahTerlarang(p).has(kod)){
-    alert("Ditolak: "+p.nama+" sudah ditempatkan di "+s.nama+" pada komponen lain. Pelajar yang sama tidak boleh kembali ke sekolah yang sama.");
+    alert("Ditolak: "+p.nama+" sudah ditempatkan di "+s.nama+" pada komponen lain.");
     render(); return;
   }
   const beban=kiraBeban();
@@ -1101,7 +1082,7 @@ function tukarSekolah(id, kod, paksa){
   const kini=(beban[k]||0) - (p.sekolah===kod?1:0);
   const kuota=kuotaSel(kod,p.opsyen,p.komponen);
   if(kini >= kuota && !paksa){
-    alert("Kuota penuh: "+s.nama+" hanya boleh menerima "+kuota+" pelajar opsyen "+p.opsyen+" ("+s.murid+" murid, "+p.komponen+"). Untuk kes khas, tandakan kotak Benarkan melebihi kuota dahulu.");
+    alert("Kuota penuh: "+s.nama+" hanya boleh menerima "+kuota+" pelajar opsyen "+p.opsyen+".");
     render(); return;
   }
   p.sekolah=kod; p.manual=true;
@@ -1109,7 +1090,7 @@ function tukarSekolah(id, kod, paksa){
   p.dikemas=new Date().toISOString();
   p.jarak=+jarakKm(p,s).toFixed(2);
   const rakanSama=state.pelajar.filter(q=>q.id!==p.id && q.kumpulan && q.kumpulan===p.kumpulan && q.sekolah && q.sekolah!==kod);
-  if(rakanSama.length) alert("Perhatian: "+rakanSama.length+" rakan dalam kumpulan "+p.kumpulan+" kini di sekolah berbeza (kongsi kenderaan tidak lagi serentak).");
+  if(rakanSama.length) alert("Perhatian: "+rakanSama.length+" rakan dalam kumpulan "+p.kumpulan+" kini di sekolah berbeza.");
   simpan(); render();
 }
 
@@ -1118,21 +1099,24 @@ function isiSenaraiSekolah(){
   const opts = state.sekolah.map(s=>`<option value="${esc(s.kod)}">${esc(s.kod)} — ${esc(s.nama)}</option>`).join("");
   for(const id of ["f-p1","f-p2","f-p3"]){
     const sel=document.getElementById(id);
+    if(!sel) continue;
     const lama=sel.value;
     sel.innerHTML=`<option value="">— tiada —</option>`+opts;
     if(lama) sel.value=lama;
   }
   const fk=document.getElementById("f-komponen");
-  if(!fk.options.length){
+  if(fk && !fk.options.length){
     fk.innerHTML=KOMPONEN.map(k=>`<option>${esc(k)}</option>`).join("");
   }
 }
 function kosongBorang(){
   suntingId=null;
-  ["f-nama","f-matrik","f-opsyen","f-alamat","f-lat","f-lon","f-rakan"].forEach(id=>document.getElementById(id).value="");
-  document.getElementById("f-kapasiti").value=0;
-  ["f-p1","f-p2","f-p3"].forEach(id=>document.getElementById(id).value="");
-  document.getElementById("f-komponen").value=KOMPONEN[0];
+  ["f-nama","f-matrik","f-ic","f-opsyen","f-alamat","f-lat","f-lon","f-rakan"].forEach(id=>{
+    const el=document.getElementById(id); if(el) el.value="";
+  });
+  const kap=document.getElementById("f-kapasiti"); if(kap) kap.value=0;
+  ["f-p1","f-p2","f-p3"].forEach(id=>{ const el=document.getElementById(id); if(el) el.value=""; });
+  const kom=document.getElementById("f-komponen"); if(kom) kom.value=KOMPONEN[0];
   document.getElementById("tajuk-borang").textContent="Tambah pelajar (alamat dummy)";
   document.getElementById("status-borang").textContent="";
 }
@@ -1170,7 +1154,9 @@ function suntingPelajar(id){
   const p=state.pelajar.find(x=>x.id===id); if(!p) return;
   suntingId=id;
   document.getElementById("f-nama").value=p.nama||"";
+  document.getElementById("f-ic").value=p.ic||"";
   document.getElementById("f-matrik").value=p.matrik||"";
+  document.getElementById("f-program").value=p.program||"PISMP";
   document.getElementById("f-opsyen").value=p.opsyen||"";
   document.getElementById("f-komponen").value=KOMPONEN.includes(p.komponen)?p.komponen:KOMPONEN[0];
   document.getElementById("f-alamat").value=p.alamat||"";
@@ -1191,94 +1177,7 @@ function hapusPelajar(id){
   simpan(); render();
 }
 
-/* ---------- permintaan sekolah & had opsyen ---------- */
-const OPSYEN_SENARAI=["Bahasa Melayu","Bahasa Inggeris (TESL)","Matematik","Sains","Pendidikan Islam",
-                      "Pendidikan Khas","Prasekolah","Pendidikan Seni Visual","Bahasa Cina","Bahasa Tamil"];
-function apiURL(){ return (window.KONFIG&&window.KONFIG.API_URL)||""; }
-const KUNCI_ADMIN=(window.KONFIG&&window.KONFIG.KUNCI)||"";
-function uaksi(a){ return apiURL()+"?aksi="+encodeURIComponent(a)+(KUNCI_ADMIN?"&kunci="+encodeURIComponent(KUNCI_ADMIN):""); }
-/* ---------- penyelia major & elektif ---------- */
-const PEN = { senarai: [], ic: [] };
-
-async function isiKomponenPenyelia(){
-  const sel = document.getElementById("pen-komponen");
-  if(!sel || sel.dataset.isi) return;
-  try{
-    const r = await fetch(uaksiLuar("komponen"), {cache:"no-store"});
-    const d = await r.json();
-    const senarai = Array.isArray(d) ? d : [];
-    if(!senarai.length) return;
-    sel.innerHTML = `<option value="">Semua komponen</option>` + senarai.map(k=>
-      `<option value="${esc(k.komponen)}">${esc(k.komponen)} — ${k.bilangan} pelajar${k.buka?"":" (ditutup)"}</option>`).join("");
-    sel.dataset.isi = "1";
-    const terbesar = senarai.slice().sort((a,b)=>b.bilangan-a.bilangan)[0];
-    if(terbesar && !sel.dataset.pilih){ sel.value = terbesar.komponen; sel.dataset.pilih = "1"; }
-  }catch(e){ /* diam */ }
-}
-
-async function muatPenyelia(){
-  const st = document.getElementById("pen-status");
-  st.textContent = "Memuat…";
-  await isiKomponenPenyelia();
-  try{
-    const k = document.getElementById("pen-komponen").value || "";
-    const r = await fetch(uaksiLuar("seliaan_semua") + "&komponen=" + encodeURIComponent(k), {cache:"no-store"});
-    const d = await r.json();
-    if(d.ralat){ st.textContent = d.ralat; return; }
-    PEN.senarai = d.senarai || [];
-    lukisPenyelia();
-    st.textContent = PEN.senarai.length + " rekod seliaan";
-  }catch(e){ st.textContent = "Gagal memuat: " + e.message; }
-}
-
-function lukisPenyelia(){
-  const q = (document.getElementById("pen-cari").value || "").trim().toLowerCase();
-  const ikut = {};
-  PEN.senarai.forEach(r=>{
-    const k = r.ic + "|" + r.komponen;
-    if(!ikut[k]) ikut[k] = { ic:r.ic, nama:r.nama, matrik:r.matrik, opsyen:r.opsyen, komponen:r.komponen, teras:null, elektif:null, kunci:false };
-    if(r.jenis === "ELEKTIF") ikut[k].elektif = r.nama_pensyarah; else ikut[k].teras = r.nama_pensyarah;
-    if(r.dikunci) ikut[k].kunci = true;
-  });
-  const baris = Object.keys(ikut).map(k=>ikut[k])
-    .filter(x=>!q || (x.nama||"").toLowerCase().includes(q) || (x.teras||"").toLowerCase().includes(q) || (x.elektif||"").toLowerCase().includes(q))
-    .sort((a,b)=>String(a.nama).localeCompare(String(b.nama)));
-
-  document.querySelector("#pen-tbl tbody").innerHTML = baris.map(x=>`<tr>
-    <td><b>${esc(x.nama)}</b><br><span class="help">${esc(x.matrik||"")} · ${esc(x.ic)} · ${jantinaP(x)==="LELAKI"?"L":"P"}</span></td>
-    <td>${esc(x.opsyen)}</td>
-    <td>${x.teras?esc(x.teras):'<span class="badge">—</span>'}</td>
-    <td>${x.elektif?esc(x.elektif):'<span class="badge">—</span>'}</td>
-    <td>${x.kunci?'<span class="badge ok">dikunci</span>':'<span class="badge">boleh diubah</span>'}</td>
-    <td><button class="btn-quiet" data-pen-ic="${esc(x.ic)}" data-pen-komponen="${esc(x.komponen)}" data-pen-kunci="${x.kunci?"0":"1"}">${x.kunci?"Buka kunci":"Kunci"}</button></td>
-  </tr>`).join("");
-
-  document.getElementById("pen-kira").textContent = baris.length + " pelajar dipaparkan.";
-  document.getElementById("cnt-penyelia").textContent = baris.length;
-
-  document.querySelectorAll("[data-pen-ic]").forEach(b=>{
-    b.onclick = async ()=>{
-      b.disabled = true; b.textContent = "Menyimpan…";
-      await fetch(uaksiLuar("seliaan_kunci"), {
-        method:"POST", headers:{"Content-Type":"text/plain;charset=utf-8"},
-        body: JSON.stringify({aksi:"seliaan_kunci", ics:[b.dataset.penIc], komponen:b.dataset.penKomponen, dikunci:b.dataset.penKunci==="1"?"ya":""})
-      });
-      await muatPenyelia();
-    };
-  });
-}
-
-const VERSI_ADMIN = "2026.11.28-2";
-
-function capVersi(){
-  const el = document.getElementById("cap-versi");
-  if(!el) return;
-  el.textContent = VERSI_ADMIN + " · " + location.host +
-    " · " + (String(window.KONFIG && window.KONFIG.API_URL || "").indexOf("script.google.com") >= 0 ? "API langsung" : "API tempatan");
-}
-
-function uaksiLuar(a){ return (window.KONFIG&&window.KONFIG.API_URL||"")+"?aksi="+encodeURIComponent(a)+(KUNCI_ADMIN?"&kunci="+encodeURIComponent(KUNCI_ADMIN):""); }
-
+/* ---------- permintaan & had opsyen ---------- */
 async function muatPermintaan(){
   try{
     const [p,t]=await Promise.all([
@@ -1288,16 +1187,13 @@ async function muatPermintaan(){
     state.permintaan = (p&&typeof p==="object")?p:{};
     state.hadOpsyen = (t&&t.hadOpsyen)||{};
     state.laras = (t&&t.laras)||{};
-    if(typeof isiKhas==="function") isiKhas();
     if(t && t.slot){
       SLOT.muridPerSlot=Math.max(20,Number(t.slot.muridPerSlot)||200);
       SLOT.min=Math.max(1,Number(t.slot.min)||1);
       SLOT.max=Math.max(SLOT.min,Number(t.slot.max)||4);
-      const el1=document.getElementById("kuota"), el2=document.getElementById("kuota-min"), el3=document.getElementById("kuota-max");
-      if(el1) el1.value=SLOT.muridPerSlot; if(el2) el2.value=SLOT.min; if(el3) el3.value=SLOT.max;
     }
-  }catch(e){ /* luar talian: kekalkan data sedia ada */ }
-  renderPermintaan(); renderHad();
+  }catch(e){ /* luar talian */ }
+  renderPermintaan(); renderHad(); isiKhas();
 }
 function renderHad(){
   const g=document.getElementById("grid-had-opsyen"); if(!g) return;
@@ -1312,27 +1208,28 @@ function renderPermintaan(){
     for(const komp of Object.keys((r&&r.komponen)||{})){
       const k=r.komponen[komp];
       const teks=Object.entries(k.opsyen||{}).map(([o,n])=>esc(o)+" <b>"+n+"</b>").join(" · ")||"—";
-      baris.push(`<tr><td><b>${esc(kod)}</b><div class="muted" style="font-size:11.5px">${esc(r.nama||"")}</div></td>
+      baris.push(`<tr><td><b>${esc(kod)}</b><div style="font-size:11.5px;color:var(--muted)">${esc(r.nama||"")}</div></td>
         <td>${esc(komp)}</td><td>${teks}</td>
-        <td>${esc(k.pic||"")}<div class="muted" style="font-size:11.5px">${esc(k.telefon||"")}</div></td>
-        <td style="font-size:12px">${k.dikemas?new Date(k.dikemas).toLocaleString("ms-MY"):""}${k.dilaras_admin?"<div class=\"muted\" style=\"font-size:11px\">dilaras admin</div>":""}</td>
+        <td>${esc(k.pic||"")}<div style="font-size:11.5px;color:var(--muted)">${esc(k.telefon||"")}</div></td>
+        <td style="font-size:12px">${k.dikemas?new Date(k.dikemas).toLocaleString("ms-MY"):""}</td>
         <td><button class="btn-quiet btn-laras" data-kod="${esc(kod)}" data-komponen="${esc(komp)}">Laras</button></td></tr>`);
     }
   }
   tb.innerHTML=baris.join("")||`<tr><td colspan="6" style="color:var(--muted)">Belum ada permintaan dihantar.</td></tr>`;
-  const bil=baris.length;
-  const cnt=document.getElementById("cnt-permintaan"); if(cnt) cnt.textContent=bil;
-  const stat=document.getElementById("stat-permintaan");
-  if(stat) stat.textContent=bil+" permintaan sekolah";
+  const cnt=document.getElementById("cnt-permintaan"); if(cnt) cnt.textContent=baris.length;
+  const stat=document.getElementById("stat-permintaan"); if(stat) stat.textContent=baris.length+" permintaan sekolah";
   const belum=document.getElementById("hint-belum");
   if(belum){
     const sudah=new Set(Object.keys(state.permintaan||{}));
     const senarai=state.sekolah.filter(s=>!sudah.has(s.kod));
     belum.textContent = senarai.length
-      ? senarai.length+" daripada "+state.sekolah.length+" sekolah belum menghantar permintaan — pelajar yang tidak dapat ditempatkan mengikut permintaan akan diagihkan secara rawak ke sekolah-sekolah ini. Contoh: "+
+      ? senarai.length+" daripada "+state.sekolah.length+" sekolah belum menghantar permintaan. Contoh: "+
         senarai.slice(0,6).map(s=>s.nama).join(", ")
       : "Semua sekolah telah menghantar permintaan.";
   }
+  document.querySelectorAll(".btn-laras").forEach(b=>{
+    b.onclick=()=>larasPermintaan(b.dataset.kod, b.dataset.komponen);
+  });
   isiPukal();
 }
 async function simpanHad(){
@@ -1347,9 +1244,9 @@ async function simpanHad(){
     if(r.ralat) throw new Error(r.ralat);
     state.hadOpsyen=r.tetapan.hadOpsyen;
     if(r.tetapan && r.tetapan.laras) state.laras=r.tetapan.laras;
-    msg.className="msg ok"; msg.textContent="Had opsyen disimpan.";
+    msg.className="ok"; msg.textContent="Had opsyen disimpan.";
     render();
-  }catch(e){ msg.className="msg bad"; msg.textContent=e.message; }
+  }catch(e){ msg.className="bad"; msg.textContent=e.message; }
 }
 function isiKhas(){
   const selSek=document.getElementById("khas-sekolah");
@@ -1362,7 +1259,7 @@ function isiKhas(){
   const selOp=document.getElementById("khas-opsyen");
   if(selOp && !selOp.dataset.isi){
     selOp.innerHTML='<option value="">— pilih opsyen —</option>'+
-      OPSYEN.map(o=>`<option value="${esc(o)}">${esc(o)}</option>`).join("");
+      OPSYEN_SENARAI.map(o=>`<option value="${esc(o)}">${esc(o)}</option>`).join("");
     selOp.dataset.isi="1";
   }
   const selKo=document.getElementById("khas-komponen");
@@ -1373,12 +1270,11 @@ function isiKhas(){
   }
   lukisKhas();
 }
-
 function lukisKhas(){
   const badan=document.querySelector("#tbl-khas tbody");
   if(!badan) return;
   const senarai=Object.entries(state.laras||{});
-  if(!senarai.length){ badan.innerHTML='<tr><td colspan="6" class="help">Tiada kuota khas. Kuota biasa digunakan.</td></tr>'; return; }
+  if(!senarai.length){ badan.innerHTML='<tr><td colspan="6" class="help">Tiada kuota khas.</td></tr>'; return; }
   const namaSek={}; (state.sekolah||[]).forEach(x=>namaSek[x.kod]=x.nama);
   badan.innerHTML=senarai.map(([k,v])=>{
     const [kod,ops,komp]=k.split("|");
@@ -1396,7 +1292,6 @@ function lukisKhas(){
     };
   });
 }
-
 async function hantarKhas(){
   try{
     const r=await fetch(uaksi("tetapan_simpan"),{method:"POST",headers:{"Content-Type":"text/plain;charset=utf-8"},
@@ -1404,23 +1299,6 @@ async function hantarKhas(){
     return r;
   }catch(e){ return {ralat:e.message}; }
 }
-
-document.getElementById("btn-khas-simpan").onclick=async()=>{
-  const msg=document.getElementById("msg-khas");
-  const kod=document.getElementById("khas-sekolah").value;
-  const ops=document.getElementById("khas-opsyen").value;
-  const komp=document.getElementById("khas-komponen").value;
-  const n=parseInt(document.getElementById("khas-kuota").value,10);
-  const sebab=document.getElementById("khas-sebab").value.trim();
-  if(!kod||!ops||!komp){ msg.className="msg bad"; msg.textContent="Pilih sekolah, opsyen dan komponen."; return; }
-  if(!(n>=1)){ msg.className="msg bad"; msg.textContent="Kuota mesti 1 atau lebih."; return; }
-  state.laras[kod+"|"+ops+"|"+komp]={kuota:n, sebab};
-  simpan(); lukisKhas(); render();
-  const r=await hantarKhas();
-  msg.className=(r&&r.ralat)?"msg bad":"msg ok";
-  msg.textContent=(r&&r.ralat)?r.ralat:("Kuota khas disimpan: "+ops+" di "+kod+" = "+n);
-};
-
 async function larasPermintaan(kod, komponen){
   const rekod=state.permintaan[kod]&&state.permintaan[kod].komponen[komponen];
   if(!rekod) return;
@@ -1430,36 +1308,35 @@ async function larasPermintaan(kod, komponen){
   if(!pilih) return;
   const opsyen=senarai[Number(pilih)-1];
   if(!opsyen) return;
-  const nilai=prompt("Bilangan baharu untuk "+opsyen+" (sekarang "+rekod.opsyen[opsyen]+"):", String(rekod.opsyen[opsyen]));
-  if(nilai===null) return;
+  const nilaiBaru=prompt("Bilangan baharu untuk "+opsyen+" (sekarang "+rekod.opsyen[opsyen]+"):", String(rekod.opsyen[opsyen]));
+  if(nilaiBaru===null) return;
   try{
     const r=await fetch(uaksi("permintaan_set"),{method:"POST",headers:{"Content-Type":"text/plain;charset=utf-8"},
-      body:JSON.stringify({kod,komponen,opsyen,nilai:Number(nilai)})}).then(x=>x.json());
+      body:JSON.stringify({kod,komponen,opsyen,nilai:Number(nilaiBaru)})}).then(x=>x.json());
     if(r.ralat) throw new Error(r.ralat);
     state.permintaan[kod]=r.permintaan;
     renderPermintaan(); render();
   }catch(e){ alert("Gagal melaras: "+e.message); }
 }
-
 async function larasPukal(){
   const msg=document.getElementById("msg-pukal");
   const operasi=document.getElementById("pukal-operasi").value;
-  const nilai=Number(document.getElementById("pukal-nilai").value);
+  const nilaiBaru=Number(document.getElementById("pukal-nilai").value);
   const ppd=document.getElementById("pukal-ppd").value;
   const komponen=document.getElementById("pukal-komponen").value;
-  if(!Number.isFinite(nilai)){ msg.className="msg bad"; msg.textContent="Nilai tidak sah."; return; }
+  if(!Number.isFinite(nilaiBaru)){ msg.className="bad"; msg.textContent="Nilai tidak sah."; return; }
   const label={min:"naikkan ke minimum",maks:"hadkan ke maksimum",peratus:"ubah ikut peratus",set:"tetapkan sama"}[operasi];
-  if(!confirm("Laras pukal: "+label+" "+nilai+(operasi==="peratus"?"%":"")+
+  if(!confirm("Laras pukal: "+label+" "+nilaiBaru+(operasi==="peratus"?"%":"")+
       "\nDaerah: "+(ppd||"semua")+"\nKomponen: "+(komponen||"semua")+"\n\nTeruskan?")) return;
   try{
     const r=await fetch(uaksi("permintaan_laras_pukal"),{method:"POST",headers:{"Content-Type":"text/plain;charset=utf-8"},
-      body:JSON.stringify({ppd,komponen,operasi,nilai})}).then(x=>x.json());
+      body:JSON.stringify({ppd,komponen,operasi,nilai:nilaiBaru})}).then(x=>x.json());
     if(r.ralat) throw new Error(r.ralat);
     state.permintaan=r.permintaan;
-    msg.className="msg ok";
+    msg.className="ok";
     msg.textContent="Selesai: "+r.sekolah+" sekolah, "+r.opsyen+" nilai opsyen diubah.";
     renderPermintaan(); render();
-  }catch(e){ msg.className="msg bad"; msg.textContent=e.message; }
+  }catch(e){ msg.className="bad"; msg.textContent=e.message; }
 }
 function isiPukal(){
   const sel=document.getElementById("pukal-komponen"); if(!sel) return;
@@ -1476,8 +1353,7 @@ function isiPukal(){
   }
 }
 
-/* ---------- segerak pelajar dari pangkalan data ---------- */
-/* ---------- penempatan dikongsi melalui pangkalan data ---------- */
+/* ---------- segerak & penempatan pusat ---------- */
 let tandatanganTerakhir="";
 let pemasaTolak=null;
 function tandatanganPenempatan(){
@@ -1488,7 +1364,7 @@ function tandatanganPenempatan(){
 async function terapkanPenempatanPusat(senyap){
   if(!apiURL()) return false;
   try{
-    const d=await (await fetch(uaksiLuar("penempatan_penuh"),{cache:"no-store"})).json();
+    const d=await (await fetch(uaksi("penempatan_penuh"),{cache:"no-store"})).json();
     if(!Array.isArray(d)) return false;
     const ikutIC={}; d.forEach(r=>{ ikutIC[r.ic]=r; });
     let ubah=0;
@@ -1516,7 +1392,7 @@ async function muatPenempatanPaksa(){
   if(!apiURL()) return alert("Tiada sambungan pangkalan data.");
   if(!confirm("Ganti semua penempatan dalam pelayar ini dengan data daripada pangkalan data?")) return;
   try{
-    const d=await (await fetch(uaksiLuar("penempatan_penuh"),{cache:"no-store"})).json();
+    const d=await (await fetch(uaksi("penempatan_penuh"),{cache:"no-store"})).json();
     if(!Array.isArray(d)) throw new Error("format salah");
     const ikutIC={}; d.forEach(r=>{ ikutIC[r.ic]=r; });
     let n=0;
@@ -1538,43 +1414,13 @@ async function muatPenempatanPaksa(){
 async function muatTetingkap(senyap){
   if(!apiURL()) return false;
   try{
-    const d=await (await fetch(uaksiLuar("tetingkap"),{cache:"no-store"})).json();
+    const d=await (await fetch(uaksi("tetingkap"),{cache:"no-store"})).json();
     if(!d || typeof d!=="object" || Array.isArray(d)) return false;
     const sebelum=JSON.stringify(state.tetingkap||{});
     state.tetingkap=d; simpan();
     if(JSON.stringify(d)!==sebelum) render();
     return true;
   }catch(e){ if(!senyap) console.warn("tetingkap:",e.message); return false; }
-}
-async function muatPenempatanPusat(senyap){
-  if(!apiURL()) return false;
-  try{
-    const r=await fetch(uaksiLuar("penempatan_penuh"),{cache:"no-store"});
-    const senarai=await r.json();
-    if(!Array.isArray(senarai) || !senarai.length) return false;
-    const ikutIC={}; state.pelajar.forEach(p=>{ if(p.ic) ikutIC[p.ic]=p; });
-    let dipakai=0;
-    senarai.forEach(rec=>{
-      const p=ikutIC[rec.ic]; if(!p) return;
-      const capP=Date.parse(p.dikemas||0)||0;
-      const capR=Date.parse(rec.dikemas||0)||0;
-      const lebihBaharu = capR>capP;
-      if(lebihBaharu && rec.sekolah!==(p.sekolah||"")){
-        /* pelayan lebih baharu: termasuk kes pemadaman (sekolah kosong) */
-        p.sekolah=rec.sekolah||null; p.jarak=rec.jarak??null;
-        p.status=rec.sekolah?(rec.status||"luar"):"";
-        p.kumpulan=rec.kumpulan||""; p.dikemas=rec.dikemas||""; dipakai++;
-      } else if(rec.sekolah && !p.sekolah){
-        p.sekolah=rec.sekolah; p.jarak=rec.jarak??null; p.status=rec.status||"luar";
-        p.kumpulan=rec.kumpulan||""; p.dikemas=rec.dikemas||""; dipakai++;
-      }
-      if(rec.kunci!==!!p.kunci && (!p.sekolah || lebihBaharu || capP===0)){
-        p.kunci=!!rec.kunci; p.dikemas=rec.dikemas||p.dikemas||""; dipakai++;
-      }
-    });
-    if(dipakai){ simpan(); render(); }
-    return dipakai>0;
-  }catch(e){ if(!senyap) console.warn("penempatan_penuh:",e.message); return false; }
 }
 function jadualkanTolakPenempatan(){
   if(!apiURL()) return;
@@ -1586,19 +1432,19 @@ function jadualkanTolakPenempatan(){
       .map(p=>({ic:p.ic, sekolah:p.sekolah||"", kumpulan:p.kumpulan||"", status:p.status||"",
                 jarak:p.jarak??null, kunci:!!p.kunci, dikemas:p.dikemas||new Date().toISOString()}));
     try{
-      const r=await fetch(apiURL()+"?aksi=penempatan_simpan",{
+      const r=await fetch(uaksi("penempatan_simpan"),{
         method:"POST", headers:{"Content-Type":"text/plain;charset=utf-8"},
         body:JSON.stringify({aksi:"penempatan_simpan", penempatan:senarai})
       });
       const d=await r.json();
       if(d && d.ok) tandatanganTerakhir=t;
-    }catch(e){ /* cuba lagi pada perubahan seterusnya */ }
+    }catch(e){ }
   },1500);
 }
 async function muatSekolahAuto(senyap){
   if(!apiURL()) return false;
   try{
-    const d=await (await fetch(uaksiLuar("sekolah"),{cache:"no-store"})).json();
+    const d=await (await fetch(uaksi("sekolah"),{cache:"no-store"})).json();
     if(!d || !Array.isArray(d.sekolah) || !d.sekolah.length) return false;
     state.sekolah=d.sekolah.map(s=>({
       kod:s.kod, nama:s.nama, jenis:s.jenis, bandar:s.bandar, pd:s.ppd,
@@ -1615,14 +1461,13 @@ async function muatSekolahAuto(senyap){
   }
 }
 async function segerakPelajar(senyap){
-  const API=(window.KONFIG&&window.KONFIG.API_URL)||"";
   const badge=document.getElementById("status-segerak");
   try{
-    const r=await fetch(uaksiLuar("pelajar_semua"),{cache:"no-store"});
+    const r=await fetch(uaksi("pelajar_semua"),{cache:"no-store"});
     const senarai=await r.json();
     if(!Array.isArray(senarai) || !senarai.length) throw new Error("pangkalan data kosong");
     const dulu={};
-    state.pelajar.forEach(p=>{ if(p.sekolah) dulu[p.ic||p.no_kad_pengenalan]=p.sekolah; });
+    state.pelajar.forEach(p=>{ if(p.sekolah) dulu[p.ic]=p.sekolah; });
     const tajuk=["nama","no_kad_pengenalan","no_angka_giliran","no_matrik","program","kohort","opsyen",
                  "komponen","kod_kursus","alamat","latitud","longitud","pilihan1","pilihan2","pilihan3","kapasiti","rakan","kemas_kini"];
     const rows=[tajuk, ...senarai.map(x=>[
@@ -1670,20 +1515,19 @@ function isiPenapis(){
   isi("filter-opsyen",[...new Set(state.pelajar.map(p=>p.opsyen).filter(Boolean))].sort(),"Semua opsyen");
   isi("filter-komponen",[...new Set(state.pelajar.map(p=>p.komponen).filter(Boolean))],"Semua komponen");
 }
-/* daerah pelajar diambil daripada sekolah terdekat dengan alamatnya */
 function daerahPelajar(p){ const c=calon(p)[0]; return c?(c.s.pd||""):""; }
 
 function render(){
-  document.getElementById("kuota").value = SLOT.muridPerSlot;
-  document.getElementById("kuota-min").value = SLOT.min;
-  document.getElementById("kuota-max").value = SLOT.max;
+  const elKuota=document.getElementById("kuota");
+  if(elKuota) elKuota.value = SLOT.muridPerSlot;
+  const elMin=document.getElementById("kuota-min"); if(elMin) elMin.value = SLOT.min;
+  const elMax=document.getElementById("kuota-max"); if(elMax) elMax.value = SLOT.max;
   document.getElementById("cnt-sekolah").textContent = state.sekolah.length;
   document.getElementById("cnt-pelajar").textContent =
     state.pelajar.filter(p=>pilihan(p).length>0).length + "/" + state.pelajar.length;
   isiSenaraiSekolah();
   const beban=kiraBeban();
 
-  // penapis aktif: daerah, kohort, opsyen, komponen
   isiPenapis();
   const F={daerah:nilai("filter-daerah"),kohort:nilai("filter-kohort"),
            opsyen:nilai("filter-opsyen"),komponen:nilai("filter-komponen"),
@@ -1692,7 +1536,7 @@ function render(){
     &&(!F.komponen||p.komponen===F.komponen)&&(!F.daerah||daerahPelajar(p)===F.daerah)
     &&(!F.pilih||(F.pilih==="sudah"?pilihan(p).length>0:pilihan(p).length===0));
 
-  // --- sekolah
+  /* SEKOLAH */
   document.getElementById("tbl-sekolah").tBodies[0].innerHTML = state.sekolah.map(s=>{
     const isi=Object.keys(beban).filter(k=>k.startsWith(s.kod+"||"))
       .map(k=>{ const b=k.split("||"); return esc(b[1])+"("+esc(b[2]||"—")+"): "+beban[k]; }).join(", ");
@@ -1700,7 +1544,7 @@ function render(){
       <td>${esc(s.bandar||"")}</td><td>${esc(s.pd||"")}</td><td>${s.murid??""}</td>
       <td>${kuotaSekolah(s.kod)}</td>
       <td>${opsyenDibenarkan(s.kod)?esc("Hanya "+opsyenDibenarkan(s.kod).join(", ")):"Semua"}</td>
-      <td class="mono">${s.lat.toFixed(4)}, ${s.lon.toFixed(4)}</td><td>${isi||"—"}</td>
+      <td class="mono">${(s.lat||0).toFixed(4)}, ${(s.lon||0).toFixed(4)}</td><td>${isi||"—"}</td>
       <td><button class="btn-mini" data-sekat="${esc(s.kod)}">${disekat(s.kod)?"Buka":"Sekat"}</button>
         ${disekat(s.kod)?'<span class="pill bad">disekat</span>':""}</td></tr>`;
   }).join("");
@@ -1712,7 +1556,7 @@ function render(){
       else state.sekat.push(kod);
       simpan(); render();
       if(apiURL()){
-        fetch(uaksiLuar("sekat"),{method:"POST",headers:{"Content-Type":"text/plain;charset=utf-8"},
+        fetch(uaksi("sekat"),{method:"POST",headers:{"Content-Type":"text/plain;charset=utf-8"},
           body:JSON.stringify({kod, sekat:!asalnya})}).catch(()=>{});
       }
     };
@@ -1723,7 +1567,7 @@ function render(){
     `<b>${state.sekolah.length}</b> sekolah · ` +
     Object.entries(kiraDaerah).sort().map(([d,n])=>`${esc(d)} ${n}`).join(" · ");
 
-  // --- pelajar
+  /* PELAJAR */
   document.getElementById("tbl-pelajar").tBodies[0].innerHTML = state.pelajar.filter(lulus).map(p=>{
     const pil=pilihan(p).map(k=>esc(k)).join(" → ") || "—";
     const kend=p.kapasiti>0 ? `Pemandu (${p.kapasiti})` : "—";
@@ -1731,13 +1575,13 @@ function render(){
       <td class="mono">${esc(p.angka||p.matrik||"—")}</td><td>${esc(p.program||"—")}</td><td>${esc(p.opsyen)}</td>
       <td>${esc(p.komponen||"—")}</td><td>${esc(p.alamat)}</td><td class="mono">${pil}</td><td>${kend}</td>
       <td class="mono">${(p.rakan||[]).length?esc(p.rakan.join("; ")):"—"}</td>
-      <td style="white-space:nowrap"><button class="mini" data-edit="${p.id}">sunting</button>
-      <button class="mini" data-hapus="${p.id}">padam</button></td></tr>`;
+      <td style="white-space:nowrap"><button class="btn-mini" data-edit="${p.id}">sunting</button>
+      <button class="btn-mini" data-hapus="${p.id}">padam</button></td></tr>`;
   }).join("");
   document.querySelectorAll("[data-edit]").forEach(b=>b.onclick=()=>suntingPelajar(b.dataset.edit));
   document.querySelectorAll("[data-hapus]").forEach(b=>b.onclick=()=>hapusPelajar(b.dataset.hapus));
 
-  // penetapan
+  /* PENETAPAN */
   const sembunyiKunci=!!(document.getElementById("sembunyi-kunci")||{}).checked;
   const senarai=state.pelajar.filter(lulus).filter(p=>!(sembunyiKunci && p.kunci));
   document.getElementById("tbl-penetapan").tBodies[0].innerHTML = senarai.map(p=>{
@@ -1745,709 +1589,385 @@ function render(){
     const terlarang=sekolahTerlarang(p);
     const ganda=s?terlarang.has(p.sekolah):false;
     const isiSlot=s?(beban[kunci(p,p.sekolah)]||0):0;
-    const st = !p.sekolah?LABEL_STATUS.gagal
-      : ganda?['bad','Sekolah berulang']
-      : p.status==="khas"?LABEL_STATUS.khas
-      : isiSlot>kuotaSekolah(p.sekolah)?['bad','Melebihi kuota']
-      : (LABEL_STATUS[p.status]||['ok','OK']);
-    const semua=state.sekolah.map(sc=>({s:sc, km:jarakKm(p,sc)})).filter(x=>x.km!=null).sort((a,b)=>a.km-b.km);
-    const papar=semua.slice(0,15);
-    if(p.sekolah && !papar.some(c=>c.s.kod===p.sekolah)){
-      const cur=semua.find(c=>c.s.kod===p.sekolah); if(cur) papar.unshift(cur);
-    }
-    const opts=`<option value="">— tiada —</option>`+papar.map(c=>{
-      const kb=(beban[kunci(p,c.s.kod)]||0)-(p.sekolah===c.s.kod?1:0);
-      const longgarK=!!(document.getElementById("longgar-kuota")||{}).checked;
-      const penuh=kb>=kuotaSekolah(c.s.kod) && !longgarK, pernah=terlarang.has(c.s.kod)||disekat(c.s.kod);
-      const tanda=c.s.kod===pilihan(p)[0]?" ★":"";
-      return `<option value="${esc(c.s.kod)}" ${c.s.kod===p.sekolah?"selected":""} ${(penuh||pernah)?"disabled":""}>
-        ${esc(c.s.nama)} — ${c.km.toFixed(1)} km${tanda}${penuh?" (penuh)":""}${pernah?" (pernah)":""}</option>`;
-    }).join("");
-    return `<tr><td>${esc(p.nama)}${p.manual?' <span class="pill warn">manual</span>':""}</td>
-      <td class="mono">${esc(p.matrik)}<br>${esc(p.ic||"")}</td><td>${esc(p.opsyen)}</td><td>${esc(p.komponen||"—")}</td>
-      <td class="mono">${esc(p.kumpulan||"—")}</td>
-      <td>${s?esc(s.nama):"—"}</td><td>${p.jarak??"—"}</td>
-      <td><span class="pill ${st[0]}">${st[1]}</span>${p.kunci?' <span class="pill warn">dikunci</span>':""}</td>
-      <td><select data-id="${p.id}">${opts}</select></td>
-      <td class="sebab" title="${esc(sebabPilihan(p))}" style="max-width:260px;font-size:11.5px;color:var(--muted)">${esc(sebabPilihan(p).slice(0,90))}${sebabPilihan(p).length>90?"…":""}</td>
-      <td><button class="mini" data-kunci="${p.id}">${p.kunci?"Buka":"Kunci"}</button></td></tr>`;
+    const st = !p.sekolah?LABEL_STATUS.gagal:LABEL_STATUS[p.status]||['','—'];
+    const pilihOpt='<option value="">—</option>'+state.sekolah
+      .filter(x=>!disekat(x.kod) && opsyenLayak(p,x.kod))
+      .map(x=>`<option value="${esc(x.kod)}"${p.sekolah===x.kod?" selected":""}>${esc(x.kod)} ${esc(x.nama)}</option>`).join("");
+    return `<tr>
+      <td><b>${esc(p.nama)}</b><div style="font-size:11.5px;color:var(--muted)">${esc(p.matrik||"")} · ${esc(p.angka||"")}</div></td>
+      <td class="mono">${esc(p.ic||"")}</td>
+      <td>${esc(p.opsyen)}</td><td>${esc(p.komponen||"")}</td>
+      <td>${esc(p.kumpulan||"—")}</td>
+      <td>${s?esc(s.nama):"—"}${ganda?' <span class="pill bad">ulang</span>':""}${s?` <span class="pill">${isiSlot}/${kuotaSel(p.sekolah,p.opsyen,p.komponen)}</span>`:""}</td>
+      <td>${p.jarak!=null?p.jarak.toFixed(2)+" km":"—"}</td>
+      <td><span class="pill ${st[0]}">${st[1]}</span></td>
+      <td><select data-tukar="${p.id}" ${p.kunci?"disabled":""}>${pilihOpt}</select></td>
+      <td style="font-size:11.5px;color:var(--muted)">${p.sekolah&&!pilihan(p).includes(p.sekolah)?"bukan pilihan":""}</td>
+      <td><button class="btn-mini" data-kunci="${p.id}">${p.kunci?"Buka":"Kunci"}</button></td>
+    </tr>`;
   }).join("");
-  document.querySelectorAll("#tbl-penetapan select").forEach(sel=>{
-    sel.onchange=e=>tukarSekolah(e.target.dataset.id, e.target.value,
-      !!(document.getElementById("longgar-kuota")||{}).checked);
-  });
-  document.querySelectorAll("#tbl-penetapan [data-kunci]").forEach(b=>{
-    b.onclick=()=>{
-      const p=state.pelajar.find(x=>x.id===b.dataset.kunci); if(!p) return;
-      if(!p.kunci && !p.sekolah) return alert("Pelajar ini belum ditempatkan — tiada apa untuk dikunci.");
-      p.kunci=!p.kunci; p.dikemas=new Date().toISOString(); simpan(); render();
+  document.querySelectorAll("[data-tukar]").forEach(sel=>{
+    sel.onchange=()=>{
+      const paksa=!!(document.getElementById("longgar-kuota")||{}).checked;
+      tukarSekolah(sel.dataset.tukar, sel.value, paksa);
     };
   });
-  document.getElementById("stat-sejarah").innerHTML =
-    `<b>${state.sejarah.length}</b> rekod arkib · ${new Set(state.sejarah.map(s=>s.matrik)).size} pelajar`;
-  jadualkanTolakPenempatan();
+  document.querySelectorAll("[data-kunci]").forEach(b=>{
+    b.onclick=()=>{
+      const p=state.pelajar.find(x=>x.id===b.dataset.kunci); if(!p) return;
+      p.kunci=!p.kunci;
+      simpan(); render(); jadualkanTolakPenempatan();
+    };
+  });
+  const ditempat=state.pelajar.filter(p=>p.sekolah).length;
+  document.getElementById("stat-penetapan").textContent = ditempat+" / "+state.pelajar.length+" ditempatkan";
+  document.getElementById("stat-sejarah").textContent = state.sejarah.length+" rekod sejarah";
 
-  // tetingkap penghantaran per komponen
-  const elT=document.getElementById("senarai-tetingkap");
-  if(elT){
-    const komponenAda=[...KOMPONEN, ...new Set(state.pelajar.map(p=>p.komponen).filter(k=>k && !KOMPONEN.includes(k)))];
-    elT.innerHTML=komponenAda.map(k=>{
-      const bil=state.pelajar.filter(p=>p.komponen===k).length;
-      const buka=state.tetingkap[k]!==false;
-      return `<div class="row" style="justify-content:space-between;border:1px solid var(--rule);border-radius:9px;padding:9px 12px">
-        <span><b>${esc(k)}</b> <span class="stat">· ${bil} pelajar · kapasiti ${kapasitiKomponen(k).toLocaleString("ms-MY")}</span></span>
-        <span class="row" style="gap:8px">
-          <span class="pill ${buka?"ok":"bad"}">${buka?"dibuka":"ditutup"}</span>
-          <button class="btn-mini" data-tetingkap="${esc(k)}">${buka?"Tutup":"Buka"}</button>
-        </span>
-      </div>`;
+  /* Kotak perubahan pilihan */
+  const berubah=senaraiPilihanBerubah();
+  const kotak=document.getElementById("kotak-berubah");
+  if(kotak){
+    if(berubah.length){
+      kotak.style.display="block";
+      document.getElementById("bil-berubah").textContent=berubah.length;
+      document.getElementById("senarai-berubah").innerHTML = berubah.slice(0,8).map(p=>
+        `${esc(p.nama)} → ${pilihan(p).map(esc).join(", ")}`).join("<br>");
+    }else{ kotak.style.display="none"; }
+  }
+
+  /* Tetingkap */
+  const tetingkap=document.getElementById("senarai-tetingkap");
+  if(tetingkap){
+    tetingkap.innerHTML = KOMPONEN.map(k=>{
+      const buka=!!(state.tetingkap||{})[k];
+      return `<label class="fld" style="flex-direction:row;align-items:center;gap:8px;font-size:13px">
+        <input type="checkbox" data-tetingkap="${esc(k)}" ${buka?"checked":""} style="width:auto">
+        <b>${esc(k)}</b> ${buka?'<span class="pill ok">dibuka</span>':'<span class="pill">ditutup</span>'}
+      </label>`;
     }).join("");
-    elT.querySelectorAll("[data-tetingkap]").forEach(b=>{
-      b.onclick=()=>{
-        const k=b.dataset.tetingkap;
-        state.tetingkap[k]=(state.tetingkap[k]===false);
+    tetingkap.querySelectorAll("[data-tetingkap]").forEach(cb=>{
+      cb.onchange=async()=>{
+        const k=cb.dataset.tetingkap;
+        state.tetingkap[k]=cb.checked;
         simpan(); render();
-        // hantar ke pelayan jika API dikonfigurasi, supaya borang pelajar ikut serta-merta
-        const API=(window.KONFIG&&window.KONFIG.API_URL)||"";
-        if(API){
-          fetch(uaksiLuar("tetingkap_simpan"),{method:"POST",
-            body:JSON.stringify({komponen:k,buka:state.tetingkap[k]})})
-            .catch(()=>{});
+        if(apiURL()){
+          await fetch(uaksi("tetingkap_simpan"),{method:"POST",headers:{"Content-Type":"text/plain;charset=utf-8"},
+            body:JSON.stringify({komponen:k, buka:cb.checked})}).catch(()=>{});
         }
       };
     });
   }
-  const ditempat=state.pelajar.filter(p=>p.sekolah).length;
-  document.getElementById("stat-penetapan").innerHTML=`<b>${ditempat}</b> / ${state.pelajar.length} ditempatkan`;
 
-  // --- pilihan berubah selepas penempatan
-  const kotakB=document.getElementById("kotak-berubah");
-  if(kotakB){
-    const berubah=senaraiPilihanBerubah();
-    document.getElementById("bil-berubah").textContent=berubah.length;
-    kotakB.style.display=berubah.length?"block":"none";
-    document.getElementById("senarai-berubah").innerHTML=berubah.slice(0,40).map(p=>{
-      const semasa=state.sekolah.find(x=>x.kod===p.sekolah);
-      const mahu=state.sekolah.find(x=>x.kod===pilihan(p)[0]);
-      return `• <b>${esc(p.nama)}</b> — sekarang: ${semasa?esc(semasa.nama):"—"} · pilihan 1: ${mahu?esc(mahu.nama):"—"}`;
-    }).join("<br>")+(berubah.length>40?`<br>… dan ${berubah.length-40} lagi`:"");
+  /* Laporan */
+  renderLaporan();
+  /* Penyelia */
+  if(document.getElementById("tab-penyelia").classList.contains("active") && !PEN.senarai.length){
+    muatPenyelia();
   }
-
-  // --- laporan
-  const kumpul={};
-  for(const p of state.pelajar.filter(lulus)){
-    if(!p.sekolah) continue;
-    (kumpul[p.sekolah] ||= {n:0, butiran:{}, km:[]});
-    kumpul[p.sekolah].n++;
-    const kk=(p.komponen||"—")+" · "+p.opsyen;
-    kumpul[p.sekolah].butiran[kk]=(kumpul[p.sekolah].butiran[kk]||0)+1;
-    if(p.jarak!=null) kumpul[p.sekolah].km.push(p.jarak);
-  }
-  renderLaporanSekolah(state.pelajar.filter(lulus));
-
-  const gkSemua=kumpulanKenderaan();
-  const dalamKumpulan=new Set();
-  gkSemua.forEach(g=>{ if(g.ahli.length>1) g.ahli.forEach(x=>dalamKumpulan.add(x.id)); });
-  const cadangan=pasanganSatuHala()
-    .filter(k=>!k.ahli.every(x=>dalamKumpulan.has(x.id)))
-    .map((k,i)=>Object.assign({},k,{label:"C"+(i+1)}));
-  const dalamCadangan=new Set();
-  cadangan.forEach(k=>k.ahli.forEach(x=>dalamCadangan.add(x.id)));
-  const gk=gkSemua.filter(g=>g.ahli.length>1 || !dalamCadangan.has(g.ahli[0].id));
-  /* penapis daerah/sekolah untuk jadual kumpulan */
-  const namaSek=kod=>{ const x=state.sekolah.find(y=>y.kod===kod); return x?x.nama:kod; };
-  const pdSek=kod=>{ const x=state.sekolah.find(y=>y.kod===kod); return x?(x.pd||""):""; };
-  const adaSekolah=kumpulan=>[...new Set(kumpulan.map(p=>p.sekolah).filter(Boolean))];
-  const selKD=document.getElementById("kum-daerah"), selKS=document.getElementById("kum-sekolah");
-  const fKD=selKD?selKD.value:"", fKS=selKS?selKS.value:"";
-  const semuaSekolahKumpulan=[...new Set([...gk,...cadangan].flatMap(g=>adaSekolah(g.ahli)))];
-  if(selKD){
-    const daerahUnik=[...new Set(semuaSekolahKumpulan.map(pdSek).filter(Boolean))].sort();
-    selKD.innerHTML=`<option value="">Semua daerah</option>`+daerahUnik.map(d=>`<option value="${esc(d)}" ${d===fKD?"selected":""}>${esc(d.replace(/^PPD\s+/i,""))}</option>`).join("");
-  }
-  if(selKS){
-    const senaraiSekolah=[...new Set(semuaSekolahKumpulan.filter(kod=>!fKD||pdSek(kod)===fKD))].sort((a,b)=>namaSek(a).localeCompare(namaSek(b)));
-    selKS.innerHTML=`<option value="">Semua sekolah</option>`+senaraiSekolah.map(k=>`<option value="${esc(k)}" ${k===fKS?"selected":""}>${esc(namaSek(k))}</option>`).join("");
-  }
-  const lulusKumpulan=g=>{
-    const sek=adaSekolah(g.ahli);
-    if(fKS) return sek.includes(fKS);
-    if(fKD) return sek.some(kod=>pdSek(kod)===fKD);
-    return true;
-  };
-  const gkPapar=gk.filter(lulusKumpulan), cadPapar=cadangan.filter(lulusKumpulan);
-
-  document.getElementById("tbl-kumpulan").tBodies[0].innerHTML=(gkPapar.length||cadPapar.length?gkPapar.map(g=>{
-    const sekolah=new Set(g.ahli.filter(p=>p.sekolah).map(p=>p.sekolah));
-    const nama=s=>state.sekolah.find(x=>x.kod===s)?.nama||s;
-    const statusKumpulan = !g.cukup ? `<span class="pill bad">Kapasiti tidak cukup</span>`
-      : sekolah.size===0 ? `<span class="pill bad">Belum ditempatkan</span>`
-      : sekolah.size>1 ? `<span class="pill bad">Berpecah</span>`
-      : `<span class="pill ok">Serentak</span>`;
-    return `<tr><td class="mono">${esc(g.label)}</td><td>${esc(g.ahli[0].komponen||"—")}</td>
-      <td>${g.ahli.map(p=>esc(p.nama)).join("<br>")}</td>
-      <td>${g.pemandu?esc(g.pemandu.nama)+" ("+g.pemandu.kapasiti+")":"—"}</td>
-      <td>${[...sekolah].map(s=>esc(nama(s))).join("<br>")||"—"}</td><td>${statusKumpulan}</td></tr>`;
-  }).join("") + cadPapar.map(k=>{
-    const sekolah=new Set(k.ahli.filter(p=>p.sekolah).map(p=>p.sekolah));
-    const nama=s=>state.sekolah.find(x=>x.kod===s)?.nama||s;
-    const pem=k.ahli.filter(p=>p.kapasiti>0).sort((a,b)=>b.kapasiti-a.kapasiti)[0]||null;
-    return `<tr><td class="mono">${esc(k.label)}</td><td>${esc(k.ahli[0].komponen||"—")}</td>
-      <td>${k.ahli.map(p=>esc(p.nama)).join("<br>")}</td>
-      <td>${pem?esc(pem.nama)+" ("+pem.kapasiti+")":"—"}</td>
-      <td>${[...sekolah].map(s=>esc(nama(s))).join("<br>")||"—"}</td>
-      <td><span class="pill warn">Cadangan — belum dua hala</span></td></tr>`;
-  }).join("") : `<tr><td colspan="6" class="small">Tiada kumpulan untuk penapis ini.</td></tr>`);
-
-  document.getElementById("stat-laporan").innerHTML=
-    `<b>${Object.keys(kumpul).length}</b> sekolah · ${state.pelajar.filter(lulus).filter(p=>!p.sekolah).length} belum ditempatkan · ${gk.filter(g=>g.ahli.length>1).length} kumpulan`;
 }
 
-/* ---------- laporan mengikut sekolah, berkumpulan ikut kenderaan ---------- */
-function warnaKumpulan(label){
-  if(!label) return null;
-  let h=0; for(const c of String(label)) h=(h*31+c.charCodeAt(0))%360;
-  return {latar:`hsl(${h} 75% 94%)`, sempad:`hsl(${h} 65% 45%)`, teks:`hsl(${h} 60% 30%)`};
+/* ---------- laporan ---------- */
+function renderLaporan(){
+  const cnt=document.getElementById("stat-laporan");
+  if(cnt) cnt.textContent = state.pelajar.filter(p=>p.sekolah).length+" pelajar ditempatkan";
+  const isi=document.getElementById("lap-sekolah-senarai");
+  if(isi){
+    const ikutSek={};
+    for(const p of state.pelajar){ if(p.sekolah){ (ikutSek[p.sekolah]=ikutSek[p.sekolah]||[]).push(p); } }
+    const senarai=state.sekolah.filter(s=>ikutSek[s.kod]);
+    isi.innerHTML = senarai.length ? senarai.map(s=>{
+      const ahli=ikutSek[s.kod];
+      return `<details><summary><b>${esc(s.nama)}</b> — ${ahli.length} pelajar</summary>
+        <ul>${ahli.map(p=>`<li>${esc(p.nama)} — ${esc(p.opsyen)} [${esc(p.komponen)}] ${p.jarak!=null?p.jarak.toFixed(1)+" km":""}</li>`).join("")}</ul></details>`;
+    }).join("") : '<p class="help">Belum ada penempatan.</p>';
+  }
+  const tbl=document.getElementById("tbl-kumpulan");
+  if(tbl){
+    const kumpulan=kumpulanKenderaan();
+    tbl.tBodies[0].innerHTML = kumpulan.map(g=>{
+      const sek=[...new Set(g.ahli.map(p=>p.sekolah).filter(Boolean))].join(", ")||"—";
+      return `<tr><td>${g.label}</td><td>${esc(g.ahli[0].komponen)}</td>
+        <td>${g.ahli.map(p=>esc(p.nama)).join(" · ")}</td>
+        <td>${g.pemandu?esc(g.pemandu.nama):"—"}</td>
+        <td>${esc(sek)}</td>
+        <td>${g.cukup?'<span class="pill ok">cukup</span>':'<span class="pill warn">tiada pemandu</span>'}</td></tr>`;
+    }).join("") || '<tr><td colspan="6" class="help">Tiada kumpulan.</td></tr>';
+  }
 }
-function pasanganSatuHala(){
-  /* pasangan yang saling menyenaraikan tetapi TIDAK membentuk kumpulan sah
-     (kapasiti tidak cukup / berbeza komponen / tidak dua hala) */
-  const ikutIC={}; state.pelajar.forEach(q=>{ if(q.ic) ikutIC[q.ic]=q; });
-  const sah=new Set();
-  kumpulanKenderaan().forEach(g=>{
-    if(!g.cukup || g.ahli.length<2) return;
-    g.ahli.forEach(x=>sah.add(x.id));
+
+/* ---------- penyelia ---------- */
+const PEN = { senarai: [], ic: [] };
+async function isiKomponenPenyelia(){
+  const sel = document.getElementById("pen-komponen");
+  if(!sel || sel.dataset.isi) return;
+  try{
+    const r = await fetch(uaksi("komponen"), {cache:"no-store"});
+    const d = await r.json();
+    const senarai = Array.isArray(d) ? d : [];
+    if(!senarai.length) return;
+    sel.innerHTML = `<option value="">Semua komponen</option>` + senarai.map(k=>
+      `<option value="${esc(k.komponen)}">${esc(k.komponen)} — ${k.bilangan} pelajar${k.buka?"":" (ditutup)"}</option>`).join("");
+    sel.dataset.isi = "1";
+    const terbesar = senarai.slice().sort((a,b)=>b.bilangan-a.bilangan)[0];
+    if(terbesar && !sel.dataset.pilih){ sel.value = terbesar.komponen; sel.dataset.pilih = "1"; }
+  }catch(e){ }
+}
+async function muatPenyelia(){
+  const st = document.getElementById("pen-status");
+  st.textContent = "Memuat…";
+  await isiKomponenPenyelia();
+  try{
+    const k = document.getElementById("pen-komponen").value || "";
+    const r = await fetch(uaksi("seliaan_semua") + "&komponen=" + encodeURIComponent(k), {cache:"no-store"});
+    const d = await r.json();
+    if(d.ralat){ st.textContent = d.ralat; return; }
+    PEN.senarai = d.senarai || [];
+    lukisPenyelia();
+    st.textContent = PEN.senarai.length + " rekod seliaan";
+  }catch(e){ st.textContent = "Gagal memuat: " + e.message; }
+}
+function lukisPenyelia(){
+  const q = (document.getElementById("pen-cari").value || "").trim().toLowerCase();
+  const ikut = {};
+  PEN.senarai.forEach(r=>{
+    const k = r.ic + "|" + r.komponen;
+    if(!ikut[k]) ikut[k] = { ic:r.ic, nama:r.nama, matrik:r.matrik, opsyen:r.opsyen, komponen:r.komponen, teras:null, elektif:null, kunci:false };
+    if(r.jenis === "ELEKTIF") ikut[k].elektif = r.nama_pensyarah; else ikut[k].teras = r.nama_pensyarah;
+    if(r.dikunci) ikut[k].kunci = true;
   });
-  const peta=new Map();
-  state.pelajar.forEach(a=>{
-    if(a.kumpulan) return;
-    (a.rakan||[]).forEach(r=>{
-      const b=ikutIC[r]; if(!b || b.kumpulan) return;
-      if(sah.has(a.id) && sah.has(b.id)) return;      // sudah jadi kumpulan sah
-      const label="C"+[a.id,b.id].sort()[0];
-      peta.set(a.id,label); peta.set(b.id,label);
-    });
-  });
-  const kumpul={};
-  state.pelajar.forEach(p=>{ const l=peta.get(p.id); if(l){ (kumpul[l] ||= []).push(p); } });
-  return Object.entries(kumpul).filter(([,a])=>a.length>1)
-    .map(([,ahli],i)=>({label:"C"+(i+1), ahli}));
-}
-function renderLaporanSekolah(senaraiPelajar){
-  const wadah=document.getElementById("lap-sekolah-senarai"); if(!wadah) return;
-  const pelajar=senaraiPelajar.filter(p=>p.sekolah);
-  const namaSekolah=kod=>{ const s=state.sekolah.find(x=>x.kod===kod); return s?s.nama:kod; };
-  const pdSekolah=kod=>{ const s=state.sekolah.find(x=>x.kod===kod); return s?(s.pd||""):""; };
-
-  // isi penapis
-  const selD=document.getElementById("lap-daerah"), selS=document.getElementById("lap-sekolah");
-  const fD=selD?selD.value:"", fS=selS?selS.value:"";
-  const daerahUnik=[...new Set(pelajar.map(p=>pdSekolah(p.sekolah)).filter(Boolean))].sort();
-  if(selD){
-    selD.innerHTML=`<option value="">Semua daerah</option>`+daerahUnik.map(d=>`<option value="${esc(d)}" ${d===fD?"selected":""}>${esc(d.replace(/^PPD\s+/i,""))}</option>`).join("");
-  }
-  const sekolahDlm=[...new Set(pelajar.map(p=>p.sekolah).filter(kod=>!fD||pdSekolah(kod)===fD))].sort((a,b)=>namaSekolah(a).localeCompare(namaSekolah(b)));
-  if(selS){
-    selS.innerHTML=`<option value="">Semua sekolah</option>`+sekolahDlm.map(k=>`<option value="${esc(k)}" ${k===fS?"selected":""}>${esc(namaSekolah(k))}</option>`).join("");
-  }
-
-  const ditapis=pelajar.filter(p=>{
-    if(fD && pdSekolah(p.sekolah)!==fD) return false;
-    if(fS && (selS?selS.value:p.sekolah)!==fS) return false;
-    if(fS && p.sekolah!==fS) return false;
-    return true;
-  });
-
-  // kumpul ikut sekolah
-  const ikut={};
-  ditapis.forEach(p=>{ (ikut[p.sekolah] ||= []).push(p); });
-  const kodSenarai=Object.keys(ikut).sort((a,b)=>namaSekolah(a).localeCompare(namaSekolah(b)));
-  if(!kodSenarai.length){ wadah.innerHTML=`<p class="help">Tiada penempatan untuk penapis ini.</p>`; return; }
-
-  // legenda warna
-  const legenda=document.getElementById("lap-legenda");
-  if(legenda){
-    const label=[...new Set(ditapis.map(p=>p.kumpulan).filter(l=>l && ditapis.some(q=>q.kumpulan===l)))];
-    const berpasangan=[...new Set(ditapis.filter(p=>p.kumpulan && ditapis.filter(q=>q.kumpulan===p.kumpulan).length>1).map(p=>p.kumpulan))];
-    legenda.innerHTML=berpasangan.length
-      ? "Warna kumpulan: "+berpasangan.sort().map(l=>{const w=warnaKumpulan(l);return `<span style="display:inline-block;margin-right:8px;padding:2px 7px;border-radius:20px;background:${w.latar};border-left:3px solid ${w.sempad};color:${w.teks}">${esc(l)}</span>`;}).join("")
-      : "";
-  }
-
-  /* pasangan satu hala: A senaraikan B tetapi B belum senaraikan A — ditanda "cadangan" */
-  const satuHala=new Map();
-  pasanganSatuHala().forEach(k=>k.ahli.forEach(q=>satuHala.set(q.id,k.label)));
-
-  wadah.innerHTML=kodSenarai.map(kod=>{
-    const ahli=ikut[kod].slice().sort((a,b)=>{
-      const ka=a.kumpulan||"~", kb=b.kumpulan||"~";
-      if(ka!==kb) return ka.localeCompare(kb);
-      return (a.nama||"").localeCompare(b.nama||"");
-    });
-    const pd=pdSekolah(kod).replace(/^PPD\s+/i,"");
-    /* kelaskan: kumpulan sah (K), cadangan satu hala (C), dan individu */
-    const kumpulanSah=new Map(), kumpulanCadangan=new Map();
-    ahli.forEach(p=>{
-      if(p.kumpulan && ahli.filter(q=>q.kumpulan===p.kumpulan).length>1){
-        if(!kumpulanSah.has(p.kumpulan)) kumpulanSah.set(p.kumpulan,[]);
-        kumpulanSah.get(p.kumpulan).push(p);
-      }else if(!p.kumpulan && satuHala.get(p.id)){
-        const lab=satuHala.get(p.id);
-        if(!kumpulanCadangan.has(lab)) kumpulanCadangan.set(lab,[]);
-        kumpulanCadangan.get(lab).push(p);
-      }
-    });
-    const ahliKumpulan=new Set([...kumpulanSah.values()].flat().map(x=>x.id));
-    const ahliCadangan=new Set([...kumpulanCadangan.values()].flat().map(x=>x.id));
-    const individu=ahli.filter(p=>!ahliKumpulan.has(p.id) && !ahliCadangan.has(p.id))
-                       .sort((a,b)=>(a.nama||"").localeCompare(b.nama||""));
-
-    const barisPelajar=(p,chip)=>`<div style="padding:6px 10px;border-radius:6px;margin:3px 0;display:flex;align-items:center;gap:8px;font-size:12.5px;background:rgba(255,255,255,.55)">
-        <b>${esc(p.nama)}</b>
-        <span style="color:var(--muted)">${esc(p.opsyen||"")}</span>
-        <span style="flex:1"></span>
-        ${chip?`<span style="font-size:10.5px;font-weight:700;padding:1px 7px;border-radius:20px;border:1px solid currentColor">${esc(chip)}</span>`:""}
-        <span style="color:var(--muted);font-size:11.5px">${p.jarak!=null?p.jarak+" km":"—"}</span>
-      </div>`;
-
-    const kotakKumpulan=[...kumpulanSah.entries()].sort().map(([label,ahliK])=>{
-      const w=warnaKumpulan(label);
-      const pemandu=ahliK.filter(x=>x.kapasiti>0).sort((a,b)=>b.kapasiti-a.kapasiti)[0];
-      return `<div style="border:2px solid ${w.sempad};background:${w.latar};border-radius:9px;padding:8px 10px;margin:4px 0 8px">
-        <div style="display:flex;align-items:center;gap:8px;font-size:11.5px;font-weight:700;color:${w.teks};margin-bottom:4px">
-          <span>🚗 KONGSI KENDERAAN ${esc(label)}</span>
-          <span style="font-weight:400">${ahliK.length} pelajar${pemandu?" · pemandu: "+esc(pemandu.nama):""}</span>
-        </div>
-        ${ahliK.map(x=>barisPelajar(x,"kongsi kenderaan")).join("")}
-      </div>`;
-    }).join("");
-
-    const kotakCadangan=[...kumpulanCadangan.entries()].map(([label,ahliC])=>{
-      const w=warnaKumpulan(label);
-      return `<div style="border:2px dashed ${w.sempad};background:${w.latar};border-radius:9px;padding:8px 10px;margin:4px 0 8px">
-        <div style="font-size:11.5px;font-weight:700;color:${w.teks};margin-bottom:4px">
-          🚗 CADANGAN KONGSI KENDERAAN (belum disahkan dua hala)
-        </div>
-        ${ahliC.map(x=>barisPelajar(x,"cadangan")).join("")}
-      </div>`;
-    }).join("");
-
-    const baris=individu.map(x=>barisPelajar(x,"")).join("");
-    return `<div style="margin-bottom:16px">
-      <div style="display:flex;align-items:baseline;gap:8px;margin-bottom:6px">
-        <b style="font-size:13.5px">${esc(namaSekolah(kod))}</b>
-        <span class="mono" style="font-size:11px;color:var(--muted)">${esc(kod)}${pd?" · "+esc(pd):""}</span>
-        <span class="spacer" style="flex:1"></span>
-        <span class="pill">${ahli.length} pelajar</span>
-      </div>
-      ${kotakKumpulan}
-      ${kotakCadangan}
-      ${baris}
-    </div>`;
-  }).join("");
-}
-
-/* ---------- eksport status untuk borang pelajar ---------- */
-function csvStatus(){
-  const beban=kiraBeban();
-  const opsyen=[...new Set(state.pelajar.map(p=>p.opsyen))];
-  const komponen=[...new Set(state.pelajar.map(p=>p.komponen))];
-  const masa=new Date().toISOString().slice(0,16).replace("T"," ");
-  const baris=["kod,opsyen,komponen,kuota,terisi,disekat,dikemas"];
-  for(const s of state.sekolah){
-    for(const o of opsyen){
-      for(const k of komponen){
-        const kk=s.kod+"||"+o+"||"+k;
-        baris.push([s.kod,o,k,kuotaSel(s.kod,o,k),beban[kk]||0,disekat(s.kod)?1:0,masa]
-          .map(v=>{ const t=String(v); return /[",\n]/.test(t)?'"'+t.replace(/"/g,'""')+'"':t; }).join(","));
-      }
-    }
-  }
-  return baris.join("\n");
-}
-function eksportStatus(){
-  const blob=new Blob(["\uFEFF"+csvStatus()],{type:"text/csv;charset=utf-8"});
-  const a=document.createElement("a");
-  a.href=URL.createObjectURL(blob);
-  a.download="status-sekolah.csv";
-  a.click(); URL.revokeObjectURL(a.href);
-}
-
-/* ---------- eksport ---------- */
-function eksport(){
-  const h=["nama","no_kad_pengenalan","no_matrik","program","kohort","opsyen","komponen","kod_kursus",
-           "alamat","pilihan1","pilihan2","pilihan3","kapasiti","rakan","kumpulan",
-           "sekolah_kod","sekolah_nama","jarak_km","status"];
-  const baris=[h.join(",")];
-  for(const p of state.pelajar){
-    const s=state.sekolah.find(x=>x.kod===p.sekolah);
-    const pil=pilihan(p);
-    baris.push([p.nama,p.ic||"",p.matrik,p.program||"",p.kohort||"",p.opsyen,p.komponen||"",p.kod||"",p.alamat,
-      pil[0]||"",pil[1]||"",pil[2]||"",p.kapasiti||0,(p.rakan||[]).join(";"),
-      p.kumpulan||"",p.sekolah||"",s?s.nama:"",p.jarak??"",
-      (LABEL_STATUS[p.status]||['',''])[1]||""].map(v=>{
-      const t=String(v==null?"":v);
-      return /[",\n]/.test(t)?'"'+t.replace(/"/g,'""')+'"':t;
-    }).join(","));
-  }
-  const blob=new Blob(["\uFEFF"+baris.join("\n")],{type:"text/csv;charset=utf-8"});
-  const a=document.createElement("a");
-  a.href=URL.createObjectURL(blob);
-  a.download="penempatan-praktikum.csv";
-  a.click(); URL.revokeObjectURL(a.href);
-}
-
-/* ---------- geokod ---------- */
-async function geokodAlamat(alamat){
-  const q=encodeURIComponent((alamat||"")+", Kedah, Malaysia");
-  const r=await fetch(`https://photon.komoot.io/api/?q=${q}&limit=1&lang=en`);
-  const j=await r.json();
-  const f=j.features && j.features[0];
-  if(!f) return null;
-  return {lat:f.geometry.coordinates[1], lon:f.geometry.coordinates[0]};
-}
-async function geokodSemua(){
-  const status=document.getElementById("geocode-status");
-  const perlu=state.pelajar.filter(p=>p.lat==null||p.lon==null);
-  if(!perlu.length){ status.textContent="Semua pelajar sudah ada koordinat."; return; }
-  let ok=0, gagal=0;
-  for(let i=0;i<perlu.length;i++){
-    const p=perlu[i];
-    status.textContent=`Geokod ${i+1}/${perlu.length}: ${p.nama}…`;
-    try{ const k=await geokodAlamat(p.alamat); if(k){ p.lat=k.lat; p.lon=k.lon; ok++; } else gagal++; }
-    catch(e){ gagal++; }
-    await new Promise(r=>setTimeout(r,350));
-  }
-  simpan(); render();
-  status.textContent=`Selesai: ${ok} berjaya, ${gagal} gagal. Semak koordinat yang mencurigakan.`;
-}
-
-/* ---------- arkib sejarah ---------- */
-function arkib(){
-  const ada=state.pelajar.filter(p=>p.sekolah);
-  if(!ada.length) return alert("Tiada penempatan untuk diarkibkan.");
-  const tahun=new Date().getFullYear();
-  const sesi=prompt("Nama sesi untuk arkib (contoh: 2026/2027):", tahun+"/"+(tahun+1));
-  if(sesi===null) return;
-  let baharu=0;
-  for(const p of ada){
-    if(state.sejarah.some(s=>s.matrik===p.matrik && s.sekolah===p.sekolah && s.komponen===p.komponen)) continue;
-    state.sejarah.push({matrik:p.matrik, nama:p.nama, sekolah:p.sekolah, opsyen:p.opsyen, komponen:p.komponen, sesi:sesi||""});
-    baharu++;
-  }
-  simpan(); render();
-  alert("Diarkibkan "+baharu+" rekod baharu (jumlah "+state.sejarah.length+").");
-}
-
-/* ---------- data contoh ---------- */
-const CONTOH_PELAJAR = `nama,no_matrik,opsyen,komponen,kod_kursus,alamat,latitud,longitud,pilihan1,pilihan2,pilihan3,kapasiti,rakan
-Nur Aisyah binti Rahman,2023123456,Bahasa Melayu,Praktikum Fasa 1,PRKA3195,"Taman Jitra Jaya, Jitra",6.2645,100.4200,KBA4009,KBA4016,KBA4013,3,2023123457;2023123458
-Muhammad Haziq bin Omar,2023123457,Matematik,Praktikum Fasa 1,PRKA3195,"Taman Bersatu, Jitra",6.2701,100.4180,KBA4009,KBA4016,KBA4013,0,2023123456;2023123458
-Tan Wei Ling,2023123458,Bahasa Inggeris (TESL),Praktikum Fasa 1,PRKA3195,"Taman Wira, Jitra",6.2680,100.4250,KBA4013,KBA4009,KBA4016,0,2023123456;2023123457
-Siti Aminah binti Yusof,2023123459,Sains,PBS 2,PRKA3171,"Kampung Padang Perahu, Jitra",6.3117,100.3648,KBA4016,KBA4009,KBA4013,0,`;
-
-/* ---------- pasang ---------- */
-function bacaFail(e, fn){
-  const f=e.target.files[0]; if(!f) return;
-  const r=new FileReader();
-  r.onload=()=>{ try{ fn(parseCSV(r.result)); }catch(err){ alert("Ralat import: "+err.message); } };
-  r.readAsText(f,"utf-8");
-  e.target.value="";
-}
-function pasang(){
-  capVersi();
-  document.querySelectorAll("nav button").forEach(b=>{
-    b.onclick=()=>{
-      document.querySelectorAll("nav button").forEach(x=>x.classList.remove("active"));
-      document.querySelectorAll("section").forEach(x=>x.classList.remove("active"));
-      b.classList.add("active");
-      document.getElementById("tab-"+b.dataset.tab).classList.add("active");
-      if(b.dataset.tab === "penyelia") muatPenyelia();
+  const baris = Object.keys(ikut).map(k=>ikut[k])
+    .filter(x=>!q || (x.nama||"").toLowerCase().includes(q) || (x.teras||"").toLowerCase().includes(q) || (x.elektif||"").toLowerCase().includes(q))
+    .sort((a,b)=>String(a.nama).localeCompare(String(b.nama)));
+  document.querySelector("#pen-tbl tbody").innerHTML = baris.map(x=>`<tr>
+    <td><b>${esc(x.nama)}</b><br><span class="help">${esc(x.matrik||"")} · ${esc(x.ic)}</span></td>
+    <td>${esc(x.opsyen)}</td>
+    <td>${x.teras?esc(x.teras):'<span class="pill">—</span>'}</td>
+    <td>${x.elektif?esc(x.elektif):'<span class="pill">—</span>'}</td>
+    <td>${x.kunci?'<span class="pill ok">dikunci</span>':'<span class="pill">boleh diubah</span>'}</td>
+    <td><button class="btn-mini" data-pen-ic="${esc(x.ic)}" data-pen-komponen="${esc(x.komponen)}" data-pen-kunci="${x.kunci?"0":"1"}">${x.kunci?"Buka kunci":"Kunci"}</button></td>
+  </tr>`).join("");
+  document.getElementById("pen-kira").textContent = baris.length + " pelajar dipaparkan.";
+  document.getElementById("cnt-penyelia").textContent = baris.length;
+  document.querySelectorAll("[data-pen-ic]").forEach(b=>{
+    b.onclick = async ()=>{
+      b.disabled = true; b.textContent = "Menyimpan…";
+      await fetch(uaksi("seliaan_kunci"), {
+        method:"POST", headers:{"Content-Type":"text/plain;charset=utf-8"},
+        body: JSON.stringify({aksi:"seliaan_kunci", ics:[b.dataset.penIc], komponen:b.dataset.penKomponen, dikunci:b.dataset.penKunci==="1"?"ya":""})
+      });
+      await muatPenyelia();
     };
   });
-  document.getElementById("pen-muat").onclick = muatPenyelia;
-  document.getElementById("pen-cari").oninput = lukisPenyelia;
-  document.getElementById("pen-komponen").onchange = muatPenyelia;
-  document.getElementById("pen-kunci").onclick = async ()=>{
-    const k = document.getElementById("pen-komponen").value || "";
-    if(!confirm("Kunci semua seliaan" + (k?" bagi "+k:"") + "?")) return;
-    await fetch(uaksiLuar("seliaan_kunci"), {method:"POST", headers:{"Content-Type":"text/plain;charset=utf-8"},
-      body: JSON.stringify({aksi:"seliaan_kunci", ics:[], komponen:k, dikunci:"ya"})});
-    muatPenyelia();
-  };
-  document.getElementById("pen-buka").onclick = async ()=>{
-    const k = document.getElementById("pen-komponen").value || "";
-    if(!confirm("Buka kunci semua seliaan" + (k?" bagi "+k:"") + "?")) return;
-    await fetch(uaksiLuar("seliaan_kunci"), {method:"POST", headers:{"Content-Type":"text/plain;charset=utf-8"},
-      body: JSON.stringify({aksi:"seliaan_kunci", ics:[], komponen:k, dikunci:""})});
-    muatPenyelia();
-  };
-  document.getElementById("btn-import-sekolah").onclick=()=>document.getElementById("file-sekolah").click();
-  document.getElementById("file-sekolah").onchange=e=>bacaFail(e, importSekolah);
-  document.getElementById("btn-import-pelajar").onclick=()=>document.getElementById("file-pelajar").click();
-  document.getElementById("file-pelajar").onchange=e=>bacaFail(e, importPelajar);
+}
 
-  document.getElementById("btn-contoh-sekolah").onclick=async()=>{
-    /* sumber utama: pangkalan data; sandaran: sekolah.csv */
-    try{
-      const r=await fetch(uaksiLuar("sekolah"),{cache:"no-store"});
-      const d=await r.json();
-      if(d && Array.isArray(d.sekolah) && d.sekolah.length){
-        state.sekolah=d.sekolah.map(s=>({
-          kod:s.kod, nama:s.nama, jenis:s.jenis, bandar:s.bandar, pd:s.ppd,
-          murid:s.murid, lat:s.lat, lon:s.lon, kuota:s.kuota, disekat:!!s.disekat,
-        }));
-        if(d.permintaan) state.permintaan=d.permintaan;
-        if(d.hadOpsyen) state.hadOpsyen=d.hadOpsyen;
-        state.sekat=state.sekolah.filter(s=>s.disekat).map(s=>s.kod);
-        simpan(); render();
-        return;
-      }
-    }catch(e){ /* jatuh ke CSV */ }
-    try{
-      const r=await fetch("sekolah.csv");
-      if(!r.ok) throw new Error("sekolah.csv tidak dijumpai");
-      importSekolah(parseCSV(await r.text()));
-    }catch(e){ alert("Gagal memuat sekolah: "+e.message); }
+/* ---------- cap versi ---------- */
+const VERSI_ADMIN = "2026.12.05";
+function capVersi(){
+  const el = document.getElementById("cap-versi");
+  if(!el) return;
+  el.textContent = VERSI_ADMIN + " · " + location.host +
+    " · " + (String(window.KONFIG && window.KONFIG.API_URL || "").indexOf("script.google.com") >= 0 ? "API langsung" : "API tempatan");
+}
+
+/* ---------- log masuk ---------- */
+document.getElementById("borang-masuk").onsubmit=(e)=>{
+  e.preventDefault();
+  const id=document.getElementById("id-pengguna").value.trim();
+  const kk=document.getElementById("kata-laluan").value;
+  if(!id||!kk){ document.getElementById("ralat-masuk").textContent="Isi kedua-dua ruang."; return; }
+  document.getElementById("pintu").hidden=true;
+  document.getElementById("shell").hidden=false;
+  capVersi();
+  muat();
+  render();
+  muatPermintaan();
+  muatTetingkap(true);
+  muatSekolahAuto(true);
+  segerakPelajar(true);
+  terapkanPenempatanPusat(true);
+  setInterval(()=>{ terapkanPenempatanPusat(true); }, 60000);
+};
+document.getElementById("btn-keluar").onclick=()=>{
+  document.getElementById("shell").hidden=true;
+  document.getElementById("pintu").hidden=false;
+  document.getElementById("kata-laluan").value="";
+};
+
+/* ---------- pasang butang ---------- */
+function pasang(){
+  /* Nav */
+  document.querySelectorAll(".rail nav button").forEach(b=>{
+    b.onclick=()=>{
+      document.querySelectorAll(".rail nav button").forEach(x=>x.classList.remove("active"));
+      b.classList.add("active");
+      document.querySelectorAll(".view").forEach(v=>v.classList.remove("active"));
+      const t=document.getElementById("tab-"+b.dataset.tab);
+      if(t) t.classList.add("active");
+      if(b.dataset.tab==="penyelia") muatPenyelia();
+    };
+  });
+
+  /* Sekolah */
+  document.getElementById("btn-import-sekolah").onclick=()=>document.getElementById("file-sekolah").click();
+  document.getElementById("file-sekolah").onchange=async(e)=>{
+    const f=e.target.files[0]; if(!f) return;
+    try{ importSekolah(parseCSV(await f.text())); alert("Import selesai."); }
+    catch(err){ alert("Ralat: "+err.message); }
+    e.target.value="";
   };
+  document.getElementById("btn-contoh-sekolah").onclick=()=>muatSekolahAuto(false);
+  document.getElementById("btn-status").onclick=()=>{
+    const baris=[["kod","nama","pilihan1","pilihan2","pilihan3","ditempatkan"]];
+    for(const p of state.pelajar){ baris.push([p.nama, p.matrik||p.ic, pilihan(p)[0]||"", pilihan(p)[1]||"", pilihan(p)[2]||"", p.sekolah||""]); }
+    const csv=baris.map(r=>r.map(v=>`"${String(v).replace(/"/g,'""')}"`).join(",")).join("\n");
+    const a=document.createElement("a");
+    a.href="data:text/csv;charset=utf-8,"+encodeURIComponent(csv);
+    a.download="status-pelajar.csv"; a.click();
+  };
+
+  /* Pelajar */
   document.getElementById("btn-contoh-pelajar").onclick=()=>segerakPelajar(false);
-  document.getElementById("btn-geocode").onclick=geokodSemua;
-  document.getElementById("btn-jalan").onclick=tetapkanAuto;
+  document.getElementById("btn-geocode").onclick=async()=>{
+    const st=document.getElementById("geocode-status");
+    const kosong=state.pelajar.filter(p=>p.lat==null||p.lon==null);
+    if(!kosong.length){ st.textContent="Semua pelajar sudah ada koordinat."; return; }
+    st.textContent="Geokod "+kosong.length+" alamat — tidak dilaksanakan (guna lat/lon manual atau Google Maps API).";
+  };
+  document.getElementById("btn-reset").onclick=()=>{
+    if(!confirm("Kosongkan semua data dalam pelayar ini?")) return;
+    state.pelajar=[]; state.sekolah=[]; state.sejarah=[]; state.sekat=[]; state.permintaan={}; state.hadOpsyen={}; state.laras={};
+    simpan(); render();
+  };
+  document.getElementById("btn-import-pelajar").onclick=()=>document.getElementById("file-pelajar").click();
+  document.getElementById("file-pelajar").onchange=async(e)=>{
+    const f=e.target.files[0]; if(!f) return;
+    if(!confirm("Muat naik akan menimpa pilihan yang pelajar sudah hantar. Teruskan?")) { e.target.value=""; return; }
+    try{ importPelajar(parseCSV(await f.text())); alert("Import selesai."); }
+    catch(err){ alert("Ralat: "+err.message); }
+    e.target.value="";
+  };
+  document.getElementById("btn-simpan-pelajar").onclick=simpanBorang;
+  document.getElementById("btn-borang-baru").onclick=kosongBorang;
+  document.getElementById("btn-geokod-borang").onclick=()=>{
+    document.getElementById("status-borang").textContent="Geokod tidak tersedia tanpa API. Isi latitud/longitud manual.";
+  };
+
+  /* Penetapan */
+  document.getElementById("btn-jalan").onclick=()=>{ tetapkanAuto(); jadualkanTolakPenempatan(); };
+  document.getElementById("btn-clear-penempatan").onclick=()=>{
+    if(!confirm("Kosongkan semua penempatan?")) return;
+    simpanUndo("kosongkan penempatan");
+    state.pelajar.forEach(p=>{ if(!p.kunci){ p.sekolah=null; p.jarak=null; p.status=""; p.dikemas=new Date().toISOString(); } });
+    simpan(); render(); jadualkanTolakPenempatan();
+  };
+  document.getElementById("btn-kunci-semua").onclick=()=>{
+    state.pelajar.forEach(p=>{ if(p.sekolah) p.kunci=true; });
+    simpan(); render(); jadualkanTolakPenempatan();
+  };
+  document.getElementById("btn-buka-kunci").onclick=()=>{
+    state.pelajar.forEach(p=>{ p.kunci=false; });
+    simpan(); render(); jadualkanTolakPenempatan();
+  };
+  document.getElementById("btn-undo").onclick=undoPenempatan;
+  document.getElementById("btn-muat-semula").onclick=muatPenempatanPaksa;
+  document.getElementById("btn-bersih-tanpa-pilihan").onclick=()=>{
+    if(!confirm("Buka kunci dan kosongkan pelajar yang belum memilih?")) return;
+    let n=0;
+    state.pelajar.forEach(p=>{
+      if(!pilihan(p).length){ p.kunci=false; p.sekolah=null; p.jarak=null; p.status=""; n++; }
+    });
+    simpan(); render(); jadualkanTolakPenempatan();
+    document.getElementById("penetapan-err").textContent=n+" pelajar dibuka & dikosongkan.";
+  };
+  document.getElementById("btn-arkib").onclick=()=>{
+    const rekod=state.pelajar.filter(p=>p.sekolah).map(p=>({
+      matrik:p.matrik, ic:p.ic, komponen:p.komponen, sekolah:p.sekolah,
+      tarikh:new Date().toISOString()
+    }));
+    if(!rekod.length) return alert("Tiada penempatan untuk diarkibkan.");
+    state.sejarah=state.sejarah.concat(rekod);
+    simpan(); render();
+  };
+  document.getElementById("btn-kosong-sejarah").onclick=()=>{
+    if(!confirm("Kosongkan sejarah?")) return;
+    state.sejarah=[]; simpan(); render();
+  };
+  document.getElementById("btn-berubah-semula").onclick=()=>{
+    const berubah=senaraiPilihanBerubah();
+    if(!berubah.length) return;
+    berubah.forEach(p=>{ p.kunci=false; p.sekolah=null; p.jarak=null; p.status=""; });
+    simpan(); render();
+  };
+  document.getElementById("btn-berubah-kunci").onclick=()=>{
+    senaraiPilihanBerubah().forEach(p=>{ p.kunci=true; });
+    simpan(); render(); jadualkanTolakPenempatan();
+  };
+  document.getElementById("auto-tetap").onchange=(e)=>{
+    if(e.target.checked) alert("Auto-penetapan dijalankan setiap kali data pelajar disegerak.");
+  };
+
+  /* Permintaan */
   document.getElementById("btn-muat-permintaan").onclick=muatPermintaan;
   document.getElementById("btn-simpan-had").onclick=simpanHad;
   document.getElementById("btn-laras-pukal").onclick=larasPukal;
-  document.getElementById("tbl-permintaan").addEventListener("click",(e)=>{
-    const b=e.target.closest(".btn-laras");
-    if(b) larasPermintaan(b.dataset.kod, b.dataset.komponen);
-  });
-  document.getElementById("btn-arkib").onclick=arkib;
-  document.getElementById("btn-kosong-sejarah").onclick=()=>{
-    if(!state.sejarah.length) return alert("Sejarah sudah kosong.");
-    if(!confirm("Padam "+state.sejarah.length+" rekod sejarah?")) return;
-    state.sejarah=[]; simpan(); render();
+  document.getElementById("btn-khas-simpan").onclick=async()=>{
+    const msg=document.getElementById("msg-khas");
+    const kod=document.getElementById("khas-sekolah").value;
+    const ops=document.getElementById("khas-opsyen").value;
+    const komp=document.getElementById("khas-komponen").value;
+    const n=parseInt(document.getElementById("khas-kuota").value,10);
+    const sebab=document.getElementById("khas-sebab").value.trim();
+    if(!kod||!ops||!komp){ msg.className="bad"; msg.textContent="Pilih sekolah, opsyen dan komponen."; return; }
+    if(!(n>=1)){ msg.className="bad"; msg.textContent="Kuota mesti 1 atau lebih."; return; }
+    state.laras[kod+"|"+ops+"|"+komp]={kuota:n, sebab};
+    simpan(); lukisKhas(); render();
+    const r=await hantarKhas();
+    msg.className=(r&&r.ralat)?"bad":"ok";
+    msg.textContent=(r&&r.ralat)?r.ralat:("Kuota khas disimpan: "+ops+" di "+kod+" = "+n);
   };
-  ["filter-daerah","filter-kohort","filter-opsyen","filter-komponen","filter-pilih"].forEach(id=>{
-    const el=document.getElementById(id); if(el) el.onchange=render;
-  });
-  const hantarSlot=()=>{
-    if(!apiURL()) return;
-    const had={};
-    document.querySelectorAll("#grid-had-opsyen input[data-had]").forEach(inp=>{ had[inp.dataset.had]=Math.max(1,Number(inp.value)||2); });
-    fetch(uaksiLuar("tetapan_simpan"),{method:"POST",headers:{"Content-Type":"text/plain;charset=utf-8"},
-      body:JSON.stringify({hadOpsyen:had, slot:{muridPerSlot:SLOT.muridPerSlot, min:SLOT.min, max:SLOT.max}})}).catch(()=>{});
-  };
-  document.getElementById("kuota").onchange=e=>{ SLOT.muridPerSlot=Math.max(20,parseInt(e.target.value)||200); render(); hantarSlot(); };
-  document.getElementById("kuota-min").onchange=e=>{ SLOT.min=Math.max(1,parseInt(e.target.value)||1); render(); hantarSlot(); };
-  document.getElementById("kuota-max").onchange=e=>{ SLOT.max=Math.max(SLOT.min, Math.min(600, parseInt(e.target.value)||4)); render(); hantarSlot(); };
-  const setKunci=(val)=>{
-    if(val){
-      const bilaSkop=(document.getElementById("skop-tetap")||{}).value||"semua";
-      const bakal=state.pelajar.filter(p=>p.sekolah && (bilaSkop!=="daerah" || !nilai("filter-daerah") || daerahPelajar(p)===nilai("filter-daerah"))).length;
-      if(!confirm("Kunci "+bakal+" pelajar yang telah ditempatkan? Selepas dikunci, penempatan mereka tidak boleh diubah tanpa buka kunci.")) return;
-      simpanUndo("kunci semua");
+
+  /* Laporan */
+  document.getElementById("btn-export").onclick=()=>{
+    const baris=[["nama","matrik","ic","opsyen","komponen","sekolah","jarak_km","status","kumpulan"]];
+    for(const p of state.pelajar){
+      if(!p.sekolah) continue;
+      const s=state.sekolah.find(x=>x.kod===p.sekolah);
+      baris.push([p.nama, p.matrik||"", p.ic||"", p.opsyen, p.komponen, s?s.nama:p.sekolah, p.jarak??"", p.status||"", p.kumpulan||""]);
     }
-    const skop=(document.getElementById("skop-tetap")||{}).value||"semua";
-    const daerahSkop=nilai("filter-daerah");
-    let n=0;
-    state.pelajar.forEach(p=>{
-      if(!p.sekolah) return;
-      if(skop==="daerah" && daerahSkop && daerahPelajar(p)!==daerahSkop) return;
-      if(p.kunci!==val){ p.kunci=val; n++; }
-    });
-    simpan(); render();
-    document.getElementById("penetapan-err").textContent=n+" pelajar "+(val?"dikunci":"dibuka kuncinya")+".";
+    const csv=baris.map(r=>r.map(v=>`"${String(v).replace(/"/g,'""')}"`).join(",")).join("\n");
+    const a=document.createElement("a");
+    a.href="data:text/csv;charset=utf-8,\uFEFF"+encodeURIComponent(csv);
+    a.download="penempatan-"+new Date().toISOString().slice(0,10)+".csv"; a.click();
   };
-  document.getElementById("btn-berubah-semula").onclick=()=>{
-    const senarai=senaraiPilihanBerubah();
-    if(!senarai.length) return alert("Tiada pelajar dengan pilihan berubah.");
-    if(!confirm(senarai.length+" pelajar akan dibuka kunci dan ditempatkan semula mengikut pilihan terbaharu. Teruskan?")) return;
-    senarai.forEach(p=>{
-      p.kunci=false; p.manual=false; p.sekolah=null; p.jarak=null; p.status=""; p.dikemas="";
-    });
-    simpan();
-    document.getElementById("skop-tetap").value="belum";
-    tetapkanAuto();
-    document.getElementById("penetapan-err").textContent=senarai.length+" pelajar ditempatkan semula mengikut pilihan terbaharu.";
+
+  /* Penyelia */
+  document.getElementById("pen-muat").onclick=muatPenyelia;
+  document.getElementById("pen-cari").oninput=lukisPenyelia;
+  document.getElementById("pen-kunci").onclick=async()=>{
+    const senarai=[...new Set(PEN.senarai.map(r=>r.ic))];
+    await fetch(uaksi("seliaan_kunci"),{method:"POST",headers:{"Content-Type":"text/plain;charset=utf-8"},
+      body:JSON.stringify({aksi:"seliaan_kunci", ics:senarai, komponen:document.getElementById("pen-komponen").value, dikunci:"ya"})});
+    muatPenyelia();
   };
-  document.getElementById("btn-berubah-kunci").onclick=()=>{
-    const senarai=senaraiPilihanBerubah();
-    senarai.forEach(p=>{ p.dikemas=p.kemas_kini||new Date().toISOString(); p.kunci=true; });
-    simpan(); render();
-    document.getElementById("penetapan-err").textContent="Penempatan sedia ada dikekalkan untuk "+senarai.length+" pelajar.";
+  document.getElementById("pen-buka").onclick=async()=>{
+    const senarai=[...new Set(PEN.senarai.map(r=>r.ic))];
+    await fetch(uaksi("seliaan_kunci"),{method:"POST",headers:{"Content-Type":"text/plain;charset=utf-8"},
+      body:JSON.stringify({aksi:"seliaan_kunci", ics:senarai, komponen:document.getElementById("pen-komponen").value, dikunci:""})});
+    muatPenyelia();
   };
-  ["kum-daerah","kum-sekolah"].forEach(id=>{
+
+  /* Penapis */
+  ["filter-daerah","filter-kohort","filter-opsyen","filter-komponen","filter-pilih","sembunyi-kunci"].forEach(id=>{
     const el=document.getElementById(id);
-    if(el) el.onchange=()=>{ if(id==="kum-daerah"){ const x=document.getElementById("kum-sekolah"); if(x) x.value=""; } render(); };
+    if(el) el.onchange=render;
   });
-  ["lap-daerah","lap-sekolah"].forEach(id=>{
-    const el=document.getElementById(id);
-    if(el) el.onchange=()=>{ if(id==="lap-daerah"){ const s=document.getElementById("lap-sekolah"); if(s) s.value=""; } render(); };
-  });
-  const cbKunci=document.getElementById("sembunyi-kunci");
-  if(cbKunci) cbKunci.onchange=()=>render();
-  document.getElementById("btn-undo").onclick=()=>undoPenempatan();
-  document.getElementById("btn-muat-semula").onclick=()=>muatPenempatanPaksa();
-  document.getElementById("btn-bersih-tanpa-pilihan").onclick=()=>{
-    const senarai=state.pelajar.filter(p=>!pilihan(p).length && (p.sekolah||p.kunci));
-    if(!senarai.length) return alert("Tiada pelajar tanpa pilihan yang ditempatkan.");
-    if(!confirm(senarai.length+" pelajar belum menghantar pilihan. Kosongkan penempatan dan buka kunci mereka?")) return;
-    simpanUndo("kosongkan yang belum memilih");
-    senarai.forEach(p=>{ p.sekolah=null; p.jarak=null; p.status=""; p.manual=false; p.kunci=false; p.kumpulan=""; p.dikemas=new Date().toISOString(); });
-    simpan(); render();
-    document.getElementById("penetapan-err").textContent=senarai.length+" pelajar tanpa pilihan dikosongkan dan dibuka kuncinya.";
-  };
-  document.getElementById("btn-kunci-semua").onclick=()=>setKunci(true);
-  document.getElementById("btn-buka-kunci").onclick=()=>setKunci(false);
-  document.getElementById("skop-tetap").onchange=()=>{};
-  const btnLayan=document.getElementById("btn-auto-layan");
-  if(btnLayan){
-    btnLayan.onclick=async()=>{
-      btnLayan.disabled=true;
-      const aktif = !(btnLayan.dataset.aktif==="1");
-      try{
-        const r=await fetch(uaksi("auto_layan"),{method:"POST",headers:{"Content-Type":"text/plain;charset=utf-8"},
-          body:JSON.stringify({aksi:"auto_layan", aktif: aktif?"ya":"tidak"})}).then(x=>x.json());
-        if(r && r.ralat){ btnLayan.textContent="ralat: "+r.ralat; }
-        else {
-          btnLayan.dataset.aktif = (r&&r.aktif)?"1":"0";
-          btnLayan.textContent="Auto pelayan (15 min): "+((r&&r.aktif)?"HIDUP":"MATI");
-        }
-      }catch(e){ btnLayan.textContent="gagal: "+e.message; }
-      btnLayan.disabled=false;
-    };
-  }
-  const autoEl=document.getElementById("auto-tetap");
-  if(autoEl){
-    try{ autoEl.checked=localStorage.getItem("praktikum.auto")==="1"; }catch(e){}
-    autoEl.onchange=()=>{
-      try{ localStorage.setItem("praktikum.auto", autoEl.checked?"1":"0"); }catch(e){}
-      if(autoEl.checked){ autoPenetapan(false); }
-    };
-  }
-  document.getElementById("btn-clear-penempatan").onclick=()=>{
-    state.pelajar.forEach(p=>{p.sekolah=null;p.jarak=null;p.manual=false;p.status="";p.kumpulan="";});
-    simpan(); render();
-  };
-  document.getElementById("btn-reset").onclick=()=>{
-    if(!confirm("Padam semua data sekolah, pelajar dan sejarah?")) return;
-    state.sekolah=[]; state.pelajar=[]; state.sejarah=[]; localStorage.removeItem(KEY); render();
-  };
-  document.getElementById("btn-export").onclick=eksport;
-  document.getElementById("btn-status").onclick=eksportStatus;
-
-  document.getElementById("btn-simpan-pelajar").onclick=simpanBorang;
-  document.getElementById("btn-borang-baru").onclick=kosongBorang;
-  document.getElementById("btn-geokod-borang").onclick=async()=>{
-    const st=document.getElementById("status-borang");
-    const alamat=document.getElementById("f-alamat").value.trim();
-    if(!alamat) return st.textContent="Isi alamat dahulu.";
-    st.textContent="Mengekod alamat…";
-    try{
-      const k=await geokodAlamat(alamat);
-      if(!k) return st.textContent="Alamat tidak dijumpai. Isi latitud/longitud manual (klik kanan pada Google Maps).";
-      document.getElementById("f-lat").value=k.lat.toFixed(6);
-      document.getElementById("f-lon").value=k.lon.toFixed(6);
-      st.textContent="Koordinat diisi: "+k.lat.toFixed(5)+", "+k.lon.toFixed(5);
-    }catch(e){ st.textContent="Geokod gagal: "+e.message; }
-  };
-}
-/* ---------- log masuk Unit Praktikum ---------- */
-const SESI = "praktikum.admin.sesi";
-const HASH_ADMIN = "52b68bc492bcd4a5bd518825b71504edc2b563e7c889669bd054e2ee87a25b22";
-
-async function sha256(teks){
-  if(!(window.crypto && crypto.subtle)) throw new Error("Pelayar ini tidak menyokong pengesahan selamat. Buka melalui http://127.0.0.1:8787");
-  const buf = await crypto.subtle.digest("SHA-256", new TextEncoder().encode(teks));
-  return [...new Uint8Array(buf)].map(b=>b.toString(16).padStart(2,"0")).join("");
-}
-function sesiSah(){
-  try{
-    const s = JSON.parse(localStorage.getItem(SESI) || "{}");
-    return !!(s.exp && s.exp > Date.now());
-  }catch(e){ return false; }
-}
-function tunjukApp(sah){
-  document.getElementById("pintu").hidden = sah;
-  document.getElementById("shell").hidden = !sah;
-  if(!sah) document.getElementById("id-pengguna").focus();
-}
-document.getElementById("borang-masuk").onsubmit = async (ev) => {
-  ev.preventDefault();
-  const ralat = document.getElementById("ralat-masuk");
-  const id = document.getElementById("id-pengguna").value.trim().toLowerCase();
-  const laluan = document.getElementById("kata-laluan").value;
-  ralat.textContent = "";
-  try{
-    const h = await sha256(id + ":" + laluan);
-    if(h === HASH_ADMIN){
-      localStorage.setItem(SESI, JSON.stringify({ id, exp: Date.now() + 8*60*60*1000 }));
-      document.getElementById("kata-laluan").value = "";
-      tunjukApp(true);
-      (async()=>{
-        if(!state.sekolah.length) await muatSekolahAuto(true);
-        await muatPenempatanPusat(true);
-        tandatanganTerakhir=tandatanganPenempatan();
-      })();
-    }else{
-      ralat.textContent = "ID atau kata laluan salah.";
-      document.getElementById("kata-laluan").value = "";
-      document.getElementById("kata-laluan").focus();
-    }
-  }catch(e){ ralat.textContent = e.message; }
-};
-document.getElementById("btn-keluar").onclick = () => {
-  localStorage.removeItem(SESI);
-  document.getElementById("kata-laluan").value = "";
-  tunjukApp(false);
-};
-tunjukApp(sesiSah());
-
-(async () => {
-  muat(); pasang(); kosongBorang(); render(); muatPermintaan();
-  if(!state.sekolah.length) await muatSekolahAuto(true);
-})();
-/* segerak sendiri dari pangkalan data: sekali semasa buka, kemudian setiap 60 saat.
-   Penempatan dan kunci dibaca SELEPAS senarai pelajar siap dimuatkan. */
-function calonAuto(){
-  return (state.pelajar||[]).filter(p=>pilihan(p).length && !p.sekolah && !p.kunci && !p.manual);
-}
-let autoSedangJalan=false;
-async function autoPenetapan(senyap){
-  if(autoSedangJalan) return;
-  const el=document.getElementById("auto-tetap");
-  if(!el || !el.checked) return;
-  const calon=calonAuto();
-  if(!calon.length) return;
-  autoSedangJalan=true;
-  const skopEl=document.getElementById("skop-tetap");
-  const asal=skopEl.value;
-  try{
-    skopEl.value="belum";                       // hanya yang belum ditempatkan
-    tetapkanAuto();
-    if(!senyap) toast(calon.length+" pelajar baharu ditempatkan secara automatik.");
-  }catch(e){ /* diam */ }
-  finally{ skopEl.value=asal; autoSedangJalan=false; }
 }
 
-async function segerakPenuh(senyap){
-  await segerakPelajar(senyap);
-  if(tandatanganPenempatan()===tandatanganTerakhir){
-    await terapkanPenempatanPusat(senyap);   // tiada perubahan tempatan → ikut pelayan sepenuhnya
-  }else{
-    await muatPenempatanPusat(senyap);       // ada perubahan belum dihantar → gabung
-  }
-  await muatTetingkap(senyap);
-  await muatPermintaan();
-  tandatanganTerakhir=tandatanganPenempatan();
-  autoPenetapan(senyap);
-}
-segerakPenuh(true);
-setInterval(()=>{
-  const f=document.activeElement;
-  const sedangMenulis=f && (f.tagName==="INPUT"||f.tagName==="SELECT"||f.tagName==="TEXTAREA");
-  if(!document.hidden && !sedangMenulis) segerakPenuh(true);
-}, 60000);
-
+/* ---------- mula ---------- */
+document.addEventListener("DOMContentLoaded",()=>{
+  pasang();
+  capVersi();
+});
 </script>
 </body>
 </html>
